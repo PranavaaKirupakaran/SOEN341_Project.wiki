@@ -26,7 +26,8 @@ Discussion: (based on last week’s progress, identify the key topics to be disc
 
 Decisions (with rationale, if necessary):
 *     •Divide the roles of each team member and assign them a task
-*     •Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
+*     •Choose the possible programming language that might be used during the project 
+(JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
 *     •Create the official GitHub repository for the project
 *     •Choose the team’s name: Team Q
 
@@ -40,7 +41,7 @@ Actions for next week (individual tasks):
 Summary & Discussion of the teamwork:
 What was successful about the group meeting?
 *     •Good contribution from everyone: Everyone proposed to contribute to advance with the critical task 
-*      •The meeting was efficient we have planned out all future task and assigned a role to every member on the team 
+*     •The meeting was efficient we have planned out all future task and assigned a role to every member on the team 
 
 What can be improved for the next group meeting?
 * •Get some more concrete idea of how we will create the website and start it.
