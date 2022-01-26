@@ -26,7 +26,7 @@ Discussion: (based on last week’s progress, identify the key topics to be disc
 
 Decisions (with rationale, if necessary):
 *     •Divide the roles of each team member and assign them a task
-*     •Choose the possible programming language that might be used during the project /n (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
+*     •Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
 *     •Create the official GitHub repository for the project
 *     •Choose the team’s name: Team Q
 
