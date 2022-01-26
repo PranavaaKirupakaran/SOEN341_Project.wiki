@@ -4,11 +4,11 @@ Welcome to the SOEN341_Project wiki!
 
 > Meeting Date: 22-01-23
 
-> Minutes writer:Amine Bouras
-
-> Meeting Participation:
+> Minutes writer: Amine Bouras
 
 ***
+
+Meeting Participation:
 
 1. Amine Bouras	        present		
 2. Pranavaa Kirupakaran	present		
