@@ -15,9 +15,6 @@ Mira Aji	        present
 Vraj Patel	        present		
 ***
 
-***
-
-
 Review of actions / activities from previous meeting: (each team member presents progress)
 Action # Comment (complete, incomplete, etc.)
 	
@@ -32,15 +29,15 @@ Decisions (with rationale, if necessary):
 
 
 Actions for next week (individual tasks):
-Action # 	Action	                   Responsible	                Due date
-A001	        The minute meeting 	   Amine Bouras	                22-01-26
-A002	        Project description	   Pranavaa Kirupakaran	        22-01-26
-A003	        Getting familiar with the needed programming language	Amine Bouras, Charbel Elias, Sami Farhat, Pranavaa Kirupakaran	                                        22-01-26
-			
+0. Action # 	Action	                   Responsible	                Due date
+1. A001	        The minute meeting 	   Amine Bouras	                22-01-26
+2. A002	        Project description	   Pranavaa Kirupakaran	        22-01-26
+3. A003	        Getting familiar with the needed programming language	Amine Bouras, Charbel Elias, Sami Farhat, Pranavaa Kirupakaran	                                        22-01-26
+		
 Summary & Discussion of the teamwork:
-    •What was successful about the group meeting?
-     Good contribution from everyone: Everyone proposed to contribute to advance with the critical task 
-     The meeting was efficient we have planned out all future task and assigned a role to every member on the team 
+What was successful about the group meeting?
+*     •Good contribution from everyone: Everyone proposed to contribute to advance with the critical task 
+*      •The meeting was efficient we have planned out all future task and assigned a role to every member on the team 
 
-    •What can be improved for the next group meeting?
-Get some more concrete idea of how we will create the website and start it.
+What can be improved for the next group meeting?
+* •Get some more concrete idea of how we will create the website and start it.
