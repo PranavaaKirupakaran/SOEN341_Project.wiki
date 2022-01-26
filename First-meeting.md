@@ -7,12 +7,12 @@ Meeting Participation:
 
 ***
 
-Amine Bouras	        present		
-Pranavaa Kirupakaran	present		
-Charbel Elias	        present		
-Sami Farhat	        present		
-Mira Aji	        present		
-Vraj Patel	        present		
+1. Amine Bouras	        present		
+2. Pranavaa Kirupakaran	present		
+3. Charbel Elias	        present		
+4. Sami Farhat	        present		
+5. Mira Aji	        present		
+6. Vraj Patel	        present		
 ***
 
 Review of actions / activities from previous meeting: (each team member presents progress)
