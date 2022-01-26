@@ -1,8 +1,11 @@
 Welcome to the SOEN341_Project wiki!
 
 > SOEN341 Meeting minutes - TEAM Q
+
 > Meeting Date: 22-01-23
+
 > Minutes writer:Amine Bouras
+
 > Meeting Participation:
 
 ***
