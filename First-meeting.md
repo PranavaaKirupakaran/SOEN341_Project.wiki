@@ -5,24 +5,30 @@ Meeting Date: 22-01-23
 Minutes writer:Amine Bouras
 Meeting Participation:
 
+***
+
 Amine Bouras	        present		
 Pranavaa Kirupakaran	present		
 Charbel Elias	        present		
 Sami Farhat	        present		
 Mira Aji	        present		
 Vraj Patel	        present		
+***
+
+***
+
 
 Review of actions / activities from previous meeting: (each team member presents progress)
 Action # Comment (complete, incomplete, etc.)
 	
 Discussion: (based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion)
-    •There was no previous meeting.
+*     •There was no previous meeting.
 
 Decisions (with rationale, if necessary):
-    •Divide the roles of each team member and assign them a task
-    •Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,          CSS, BOOTSRAP, VS CODE)
-    •Create the official GitHub repository for the project
-    •Choose the team’s name: Team Q
+*     •Divide the roles of each team member and assign them a task
+*     •Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,          CSS, BOOTSRAP, VS CODE)
+*     •Create the official GitHub repository for the project
+*     •Choose the team’s name: Team Q
 
 
 Actions for next week (individual tasks):
