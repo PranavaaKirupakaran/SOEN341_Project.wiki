@@ -1,6 +1,6 @@
 In order to complete this project, we had to assess and understand the strength of everyone.
 We were able to distribute the roles depending on each one of us’ strength in order to make 
-the most out of the team that we have. We concluded that we had to meet three times a week 
+the most out of the team that we have. We concluded that we had to meet two times a week 
 in order to make sure the program is progressing at a correct pace, and to make sure that 
 we would be able to share the skills and knowledge acquired during our time programming.
 At each meeting, we will make sure that all team members are up to date on their tasks, 
