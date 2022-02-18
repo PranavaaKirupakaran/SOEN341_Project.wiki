@@ -2,7 +2,7 @@
 
 # Sprint 1
 
-## Activities
+## Requirements
 
 1.	GitHub Initiation
 2.	README file submission
