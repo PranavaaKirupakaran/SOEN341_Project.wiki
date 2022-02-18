@@ -6,3 +6,5 @@
 1. What Problem Does Tag Solve?
 1. What Design Principles Underlie Tag?
 1. How Does Tag Accomplish Its Goals?
+
+# What is Tag?
