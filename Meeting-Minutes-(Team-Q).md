@@ -6,9 +6,9 @@ Each meeting follows the same structure:
 * **To Do**: decisions that need to be made and tasks to complete for the next meeting
 * **Action Items**: assigning tasks to be completed by a given due date
 
-[Meeting #1](#meeting-#1:)
+[Meeting #1: Jan. 23](#meeting-1---date-jan-23:)
 
-[Meeting #2: February 6](#meeting-2-february-6)
+[Meeting #2: Feb. 6](#meeting-2---date-feb-6)
 
 # Meeting #2 - Date: Feb. 6
 Virtual meeting
