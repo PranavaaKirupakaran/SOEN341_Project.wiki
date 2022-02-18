@@ -1,4 +1,4 @@
-![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/meetings.png)
+![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/minutes.png)
 
 The purpose of this page is to keep track of our team interactions. Each meeting follows the same agenda.
 
