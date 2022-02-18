@@ -1,9 +1,12 @@
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/Wiki/Wiki%20Logo.png)
 
 [1. Overview](#Overview)
+
 [2. Web App Stack](#WebAppStack)
+
 [3. Local Developmeny Environment](#LocalDevelopmentEnvironment)
-[4. Supporting Tools](#Supporting Tools)
+
+[4. Supporting Tools](#SupportingTools)
 
 # Overview
 Tag is an e-commerce application built on Livewire, a library readily available within the Laravel framework.
