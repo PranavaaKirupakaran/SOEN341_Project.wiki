@@ -6,9 +6,13 @@
 4. What Design Principles Underlie Tag?
 5. How Does Tag Accomplish Its Goals?
 
-# What Is Tag?
+# Overview
 Tag is an e-commerce application built on Livewire, a full-stack framework for Laravel that enables a developer to build a dynamic interface that is less complex within the Laravel environment.
 
+# Web App Stack
+## Back-End
+
+## Front-End 
 What is Laravel and why it is used?
 Laravel is an open-source PHP framework designed to make developing web apps easier and faster through built-in features. These features are part of what makes Laravel so widely used by web developers:
 
