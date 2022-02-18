@@ -18,7 +18,7 @@ Laravel is an open-source PHP framework. It offers a modular packaging system wi
 Tools like Vue and React are extremely powerful, but the complexity they add to a full-stack developer's workflow is high. The Livewire library significantly reduced this complexity by allowing Tag to render and update HTML from the server side. As developers, it meant that we were able to code the front-end in Laravel and it prevented us from duplicating the app's logic in the front-end.
 
 # Local Development Environment: XAMPP
-XAMPP is a software distribution which include MySQL (a relational datavase), Apache (a web server), MySQL database (actually MariaDB), PHP and Perl all in one package. XAMPP allows us to run Laravel locally.
+XAMPP is a software distribution which include MySQL (a relational datavase), Apache (a web server), MySQL database (actually MariaDB), PHP and Perl all in one package. XAMPP allowed us to host and test our Laravel app locally.
 
 # Supporting Tools
 ## Visual Studio Code (VSC)
