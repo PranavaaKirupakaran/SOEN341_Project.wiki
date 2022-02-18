@@ -12,6 +12,6 @@
 | Commits of all members | Open issues or plan for the next Sprint |  | Completed|   
 
 ### Additional Details
-* Meetings Minutes file (minutes files should be named <teamName_Sprint#_meetingnumber_meetingdate>
+* Naming Convention for the Meetings Minutes is as follows: <teamName_Sprint#_meetingnumber_meetingdate>
 
 # Sprint 2
