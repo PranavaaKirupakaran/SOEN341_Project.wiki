@@ -1,10 +1,9 @@
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/Wiki/Wiki%20Logo.png)
 
-1. What Is Tag?
-2. What Is Tag For? 
-3. What Problem Does Tag Solve? 
-4. What Design Principles Underlie Tag?
-5. How Does Tag Accomplish Its Goals?
+1. Overview
+2. Local Development Environment
+3. Web App Stack
+4. Design Principles
 
 # Overview
 Tag is an e-commerce application built on Livewire, a full-stack framework for Laravel that enables a developer to build a dynamic interface that is less complex within the Laravel environment.
