@@ -8,6 +8,8 @@
 
 [4. Supporting Tools](#supporting-tools)
 
+[5. Releases](#releases)
+
 # Overview
 Tag is an e-commerce application built on Livewire, a library readily available within the Laravel framework.
 
