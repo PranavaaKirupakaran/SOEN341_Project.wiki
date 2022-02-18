@@ -13,6 +13,6 @@
 
 ### Additional Details
 * Naming Convention for the Meetings Minutes is as follows: <teamName_Sprint#_meetingnumber_meetingdate>
-* Meeting Minutes can be found here: ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes)
+* Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes)
 
 # Sprint#2
