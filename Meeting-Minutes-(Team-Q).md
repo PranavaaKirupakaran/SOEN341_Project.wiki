@@ -14,7 +14,6 @@ Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
 
 # Meeting #2 - Date: Feb. 6
-Virtual meeting
 
 ## Roll call
 | Team Member | Role | Attendance | 
