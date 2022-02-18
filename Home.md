@@ -1,4 +1,4 @@
-![](Wiki/Wiki Logo.png)
+![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/Wiki/Wiki%20Logo.png)
 
 
 1. What Is Tag?
