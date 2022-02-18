@@ -11,8 +11,8 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 
 **Meeting Log**
 
-* [Team Q - Sprint#1 - Meeting#1 - Meeting Date: Jan. 23](#meeting-1---date-jan-23)
-* [Team Q - Sprint#2 - Meeting#2 - Meeting Date: Feb. 6](#meeting-2---date-feb-6)
+* [Team Q - Sprint#1 - Meeting#1 - Meeting Date: Jan. 23](#team-q---sprint1---meeting1---meeting-datejan-23)
+* [Team Q - Sprint#2 - Meeting#2 - Meeting Date: Feb. 6](#team-q---sprint2---meeting2---meeting-datefeb-6)
 
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
