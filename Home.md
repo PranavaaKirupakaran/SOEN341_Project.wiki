@@ -38,5 +38,5 @@ VSC is a streamlined code editor with extensive support for development operatio
 This project was implemented with the following:
 * Laravel Framework 9.0.2
 * Livewire 2.10.2
-* XAMPP: PHP 8.1.2, MySQL 
+* XAMPP: PHP 8.1.2
 * Visual Studio Code 1.64.2
