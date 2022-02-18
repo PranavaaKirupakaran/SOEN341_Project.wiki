@@ -9,7 +9,7 @@
 | GitHub initiation | Create repo and add project contributors | [Project GitHub](https://github.com/PranavaaKirupakaran/SOEN341_Project) | Completed | 
 | README file | Add project description, team Members and roles, project approach, and technology |  | Completed |  
 | Task breakdown | Provide 4 user stories with details, including team members' responsibilities|  | Completed|  
-| Commits of all members | Open issues or plan for the next Sprint |  | Completed|   
+| Commits of all members | Open issues or plan for the next Sprint | [Initial User Stories](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/User%20Stories) | Completed|   
 
 ### Additional Details
 * Naming Convention for the Meetings Minutes is as follows: <teamName_Sprint#_meetingnumber_meetingdate>
