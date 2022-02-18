@@ -25,3 +25,4 @@ XAMPP is a software distribution which include MySQL (a relational datavase), Ap
 VSC is a streamlined code editor with extensive support for development operations such as debugging, task running, and version control. 
 
 ### Laravel Extensions
+The Laravel blade snippets extension adds syntax highlight support for Laravel Blade within the VSC.
