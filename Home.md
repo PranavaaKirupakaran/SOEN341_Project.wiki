@@ -33,3 +33,10 @@ VSC is a streamlined code editor with extensive support for development operatio
 * **Laravel Extra Intellisense**: provided autocompletion features.
 * **Laravel Blade Snippets**: added syntax highlight support for Laravel Blade within VSC.
 * **Laravel Blade Spacer**: automatically added spacing to our templating markers.
+
+# Releases
+This project was implemented with the following:
+* Laravel 9
+* Livewire
+* XAMPP 
+* Visual Studio Code
