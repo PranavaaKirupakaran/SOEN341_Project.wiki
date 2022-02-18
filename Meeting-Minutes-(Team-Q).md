@@ -1,5 +1,4 @@
-The purpose of this page is to keep track of our team interactions, with the most recent team meeting listed at the top. 
-Each meeting follows the same agenda.
+The purpose of this page is to keep track of our team interactions. Each meeting follows the same agenda.
 
 ** Meeting Agenda**
 * **Roll Call**: taking attendance
@@ -11,8 +10,8 @@ Each meeting follows the same agenda.
 
 [Meeting #2 - Date: Feb. 6](#meeting-2---date-feb-6)
 
-Make sure to use the following template when adding new meeting minutes.
-[Meeting Template](#meeting-template)
+Make sure to use the following template when adding new meeting minutes:
+[Meeting Template](#meeting-template), do not forget to add the information at the bottom of page.
 
 # Meeting #2 - Date: Feb. 6
 Virtual meeting
