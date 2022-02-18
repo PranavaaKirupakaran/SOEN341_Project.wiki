@@ -4,13 +4,14 @@
 
 ## Requirements
 
-| Activities | Sprint Details | Status | 
-| ------------------- | ------------------- |  ------------------- | 
-| GitHub initiation | Create repo and add project contributors | Completed | 
-| README file | Add project description, team Members and roles, project approach, and technology | Completed |  
-| Task breakdown | Provide 4 user stories with details, includomg team members' responsibilities | Completed|  
-| Commits of all members | Open issues or plan for the next Sprint | Completed|  
+| Activities | Sprint Details | Reference | Status | 
+| ------------------- | ------------------- |  ------------------- | ------------------- | 
+| GitHub initiation | Create repo and add project contributors |  | Completed | 
+| README file | Add project description, team Members and roles, project approach, and technology |  | Completed |  
+| Task breakdown | Provide 4 user stories with details, including team members' responsibilities|  | Completed|  
+| Commits of all members | Open issues or plan for the next Sprint |  | Completed|   
 
+### Additional Details
 * Meetings Minutes file (minutes files should be named <teamName_Sprint#_meetingnumber_meetingdate>
 
 # Sprint 2
