@@ -1,14 +1,17 @@
 The purpose of this page is to keep track of our team interactions, with the most recent team meeting listed at the top. 
-Each meeting follows the same structure:
-**Agenda**
+Each meeting follows the same agenda.
+
+** Meeting Agenda**
 * **Roll Call**: taking attendance
 * **Action Review**: discussing tasks and their progress (in progress vs. completed)
 * **To Do**: decisions that need to be made and tasks to complete for the next meeting
 * **Action Items**: assigning tasks to be completed by a given due date
 
-[Meeting #1: Jan. 23](#meeting-1---date-jan-23:)
+[Meeting #1: Jan. 23](#meeting-1---date-jan-23)
 
 [Meeting #2: Feb. 6](#meeting-2---date-feb-6)
+
+[Meeting #X: MMM. DD](#meeting-x---date-mmm-dd)
 
 # Meeting #2 - Date: Feb. 6
 Virtual meeting
