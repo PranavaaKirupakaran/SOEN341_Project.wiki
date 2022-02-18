@@ -1,10 +1,13 @@
-The purpose of this page is to keep track of our team interactions, with the most recent meeting listed at the top.
+The purpose of this page is to keep track of our team interactions, with the most recent team meeting listed at the top. 
+Each meeting follows the same structure:
+**Agenda**
+* **Roll Call**: taking attendance
+* **Action Review**: discussing tasks and their progress (in progress vs. completed)
+* **To Do**: decisions that need to be made and tasks to complete for the next meeting
+* **Action Items**: assigning tasks to be completed by a given due date
 
-# Meeting #2: February 6
-## Agenda
-* Roll call 
-* Review of actions / activities from previous meeting: (each team member presents progress)
-* Round table: each member presents what they have done so far.
+# Weekly Meeting #2: February 6
+Virtual meeting
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -27,11 +30,12 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 * Create the website's base structure during the first week.
 * JavaScript will be used for the login page and PHP for the data.
 
-## Actions Items (Due Next Week)
-0. Action # 	Action	                                                 Responsible	                Due date
-1. A001	        Keep working on the minute meeting and adjust them 	 Amine Bouras	                13-02-2022
-2. A002	        Website's base structure                                 Vraj Patel                     13-02-2022
-3. A003	        Working two user stories (login page, shopping cart)     Every team member	        13-02-2022
+## Actions Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Keep working on the minute meetinsg and adjust them | Amine Bouras | Feb. 13 | 
+| Look into a potential structure for the web app  | Vraj Patel | Feb. 13 |  
+| Work on at least two user stories | Every team member | Feb. 13 |  
 		
 ## Discussion & Summary
 What was successful about the group meeting?
