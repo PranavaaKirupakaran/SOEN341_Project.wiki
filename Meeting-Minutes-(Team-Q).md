@@ -11,7 +11,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 [Meeting #2 - Date: Feb. 6](#meeting-2---date-feb-6)
 
 Make sure to use the following template when adding new meeting minutes:
-[Meeting Template](#meeting-template), do not forget to add the information at the bottom of page.
+[Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
 
 # Meeting #2 - Date: Feb. 6
 Virtual meeting
