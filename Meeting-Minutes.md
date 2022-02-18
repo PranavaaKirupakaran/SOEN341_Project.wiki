@@ -27,7 +27,7 @@ Make sure to use the following template when adding new meeting minutes:
 | Vraj Patel | Attendee | Present |  
 	
 Discussion: (based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion)
-*     •There was no previous meeting.
+* There was no previous meeting.
 
 Decisions (with rationale, if necessary):
 * Divide the roles of each team member and assign them a task
@@ -42,14 +42,13 @@ Actions Items
 | Work on the project description | Pranavaa Kirupakaran | Jan. 26 | 
 | Get familiar with the various programming languages | Every team member | Jan. 26 | 
 		
-Summary & Discussion of the teamwork:
-What was successful about the group meeting?
+Team work Review
+**What was successful about the meeting?**
 * Good contribution from everyone: Everyone proposed to contribute to advance with the critical task 
 * The meeting was efficient we have planned out all future task and assigned a role to every member on the team 
 
-What can be improved for the next group meeting?
+**What can be improved for the next meeting?**
 * Get some more concrete idea of how we will create the website and start it.
-
 
 # Meeting #2 - Date: Feb. 6
 
