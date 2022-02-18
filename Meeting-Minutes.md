@@ -53,7 +53,7 @@ Decisions (with rationale, if necessary):
 **What can be improved?**
 * It would be ideal to get a more concrete idea of how the web app will be implemented.
 
-# Meeting #2 - Date: Feb. 6
+# Team Q - Sprint#2 - Meeting#2 - Meeting Date:Feb. 6
 
 ## Roll call
 | Team Member | Role | Attendance | 
