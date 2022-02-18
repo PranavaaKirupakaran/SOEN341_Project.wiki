@@ -7,9 +7,10 @@ Each meeting follows the same structure:
 * **Action Items**: assigning tasks to be completed by a given due date
 
 [Meeting #1](#meeting-#1:)
+
 [Meeting #2: February 6](#meeting-2-february-6)
 
-# Meeting #2 February 6
+# Meeting #2 - Date: February 6
 Virtual meeting
 
 ## Roll call
