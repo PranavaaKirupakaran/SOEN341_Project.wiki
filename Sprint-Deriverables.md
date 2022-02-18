@@ -1,4 +1,4 @@
-![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/Wiki%20Agile.png)
+![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/deliverables.png)
 
 # Sprint 1
 
