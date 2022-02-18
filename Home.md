@@ -10,8 +10,7 @@
 Tag is an e-commerce application built on Livewire, a full-stack framework for Laravel that enables a developer to build a dynamic interface that is less complex within the Laravel environment.
 
 # What Problem Does Livewire Solve?
-Tools like Vue and React are extremely powerful, but the complexity they add to a full-stack developer's workflow is high. Thanks to Livewire lets you render and update your HTML from the server side. It means you can write your front end in Laravel, and it saves you duplicating your application logic in the front end.
-
+Tools like Vue and React are extremely powerful, but the complexity they add to a full-stack developer's workflow is high. Livewire significantly reduced this complexity by allowing Tag to render and update HTML from the server side. As developers, it meant that we were able to code the front-end in Laravel and it prevented duplicating the application's logic in the front-end.
 
 # What Design Principles Underlie Tag?
 
