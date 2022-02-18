@@ -1,5 +1,6 @@
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/Wiki/Wiki%20Logo.png)
 
+[1. Overview](#Overview)
 1. Overview
 2. Web App Stack
 3. Local Development Environment
