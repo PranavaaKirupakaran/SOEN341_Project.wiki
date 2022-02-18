@@ -1,5 +1,5 @@
-What Is Tag?
-What Is Tag For?
-What Problem Does Tag Solve?
-What Design Principles Underlie Tag?
-How Does Tag Accomplish Its Goals?
+1. What Is Tag?
+2. What Is Tag For?
+1. What Problem Does Tag Solve?
+1. What Design Principles Underlie Tag?
+1. How Does Tag Accomplish Its Goals?
