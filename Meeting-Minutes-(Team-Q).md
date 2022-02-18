@@ -13,40 +13,28 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
 
-# Meeting #1 - DateL Jan. 6
-> SOEN341 Meeting minutes - TEAM Q
+# Meeting #1 - Date Jan. 23
 
-> Meeting Date: 23-01-22
-
-> Minutes writer: Amine Bouras
-
-***
-
-Meeting Participation:
-
-1. Amine Bouras	        present		
-2. Pranavaa Kirupakaran	present		
-3. Charbel Elias	        present		
-4. Sami Farhat	        present		
-5. Mira Aji	        present		
-6. Vraj Patel	        present		
-***
-
-Review of actions / activities from previous meeting: (each team member presents progress)
-Action # Comment (complete, incomplete, etc.)
+## Roll call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Amine Bouras | Minute Taker | Present | 
+| Pranavaa Kirupakaran | Attendee | Present |  
+| Charbel Elias | Attendee | Present |  
+| Sami Farhat | Attendee | Present |  
+| Mira Aji | Attendee | Present |  
+| Vraj Patel | Attendee | Present |  
 	
 Discussion: (based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion)
 *     •There was no previous meeting.
 
 Decisions (with rationale, if necessary):
-*     •Divide the roles of each team member and assign them a task
-*     •Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
-*     •Create the official GitHub repository for the project
-*     •Choose the team’s name: Team Q
-
+* Divide the roles of each team member and assign them a task
+* Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
+* Create the official GitHub repository for the project
+* Choose the team’s name: Team Q
 
 Actions for next week (individual tasks):
-0. Action # 	Action	                   Responsible	                Due date
 1. A001	        The minute meeting 	   Amine Bouras	                22-01-26
 2. A002	        Project description	   Pranavaa Kirupakaran	        22-01-26
 3. A003	        Getting familiar with the needed programming language	Amine Bouras, Charbel Elias, Sami Farhat, Pranavaa Kirupakaran	                                        22-01-26
@@ -58,6 +46,7 @@ What was successful about the group meeting?
 
 What can be improved for the next group meeting?
 * Get some more concrete idea of how we will create the website and start it.
+
 
 # Meeting #2 - Date: Feb. 6
 
