@@ -19,6 +19,6 @@ Sprint 1 Deliverables that can be tracked on your GitHub:
 2.	Task Breakdown (details of the stories with team members responsibility, if known, for the current sprint). 
 3.	Open issues or plan for next Sprint
 
-•	Meetings Minutes file (minutes files should be named <teamName_Sprint#_meetingnumber_meetingdate>
+• Meetings Minutes file (minutes files should be named <teamName_Sprint#_meetingnumber_meetingdate>
 
 # Sprint 2
