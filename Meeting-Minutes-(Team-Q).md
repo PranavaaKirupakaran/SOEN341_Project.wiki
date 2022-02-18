@@ -2,8 +2,9 @@ The purpose of this page is to keep track of our team interactions, with the mos
 
 # Meeting #2: February 6
 ## Agenda
-Review of actions / activities from previous meeting: (each team member presents progress)
-Action # Comment (complete, incomplete, etc.)
+* Roll call 
+* Review of actions / activities from previous meeting: (each team member presents progress)
+* Round table: each member presents what they have done so far.
 
 ## Roll call
 | Team Member | Role | Attendance | 
