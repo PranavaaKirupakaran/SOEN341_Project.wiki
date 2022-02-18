@@ -3,7 +3,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 **Meeting Agenda**
 * **Roll Call**: taking attendance
 * **Action Review**: discussing tasks and their progress (in progress vs. completed)
-* **To Do**: decisions that need to be made and tasks to complete for the next meeting
+* **Discussion**: 
 * **Action Items**: assigning tasks to be completed by a given due date
 
 **Meeting Log**
