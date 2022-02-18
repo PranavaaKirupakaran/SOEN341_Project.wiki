@@ -10,7 +10,7 @@ Each meeting follows the same structure:
 
 [Meeting #2: February 6](#meeting-2-february-6)
 
-# Meeting #2 - Date: February 6
+# Meeting #2 - Date: Feb. 6
 Virtual meeting
 
 ## Roll call
