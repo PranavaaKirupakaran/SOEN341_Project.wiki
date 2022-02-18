@@ -9,10 +9,8 @@
 # What Is Tag?
 Tag is an e-commerce application built on Livewire, a full-stack framework for Laravel that enables a developer to build a dynamic interface that is less complex within the Laravel environment.
 
-# What Is Tag For?
-
-# What Problem Does Tag Solve?
-A modern full-stack web app can be a bit complex to build especially with tools like Vue and React and this is the problem Livewire aims to solve.
+# What Problem Does Livewire Solve?
+Tools like Vue and React are extremely powerful, but the complexity they add to a full-stack developer's workflow is high. Thanks to Livewire lets you render and update your HTML from the server side. It means you can write your front end in Laravel, and it saves you duplicating your application logic in the front end.
 
 
 # What Design Principles Underlie Tag?
