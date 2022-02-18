@@ -9,8 +9,6 @@
 3.	Task Breakdown
 4.	Commits of all members
 
-# Sprint 2
-
 Sprint 1 Deliverables that can be tracked on your GitHub:
 •	README file with
 1.	Description of the Project
@@ -22,3 +20,5 @@ Sprint 1 Deliverables that can be tracked on your GitHub:
 3.	Open issues or plan for next Sprint
 
 •	Meetings Minutes file (minutes files should be named <teamName_Sprint#_meetingnumber_meetingdate>
+
+# Sprint 2
