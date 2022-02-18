@@ -1,7 +1,8 @@
-> SOEN341 Meeting minutes - TEAM Q
+# Overview
 
 # Meeting #2: February 6
 
+## Roll call
 | Team Member  | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
 | Amine Bouras | Minute Taker | Present | 
