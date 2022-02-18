@@ -1,14 +1,15 @@
 The purpose of this page is to keep track of our team interactions. Each meeting follows the same agenda.
 
-** Meeting Agenda**
+**Meeting Agenda**
 * **Roll Call**: taking attendance
 * **Action Review**: discussing tasks and their progress (in progress vs. completed)
 * **To Do**: decisions that need to be made and tasks to complete for the next meeting
 * **Action Items**: assigning tasks to be completed by a given due date
 
-[Meeting #1 - Date: Jan. 23](#meeting-1---date-jan-23)
+**Meeting Log**
 
-[Meeting #2 - Date: Feb. 6](#meeting-2---date-feb-6)
+* [Meeting #1 - Date: Jan. 23](#meeting-1---date-jan-23)
+* [Meeting #2 - Date: Feb. 6](#meeting-2---date-feb-6)
 
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
@@ -34,10 +35,12 @@ Decisions (with rationale, if necessary):
 * Create the official GitHub repository for the project
 * Choose the team’s name: Team Q
 
-Actions for next week (individual tasks):
-1. A001	        The minute meeting 	   Amine Bouras	                22-01-26
-2. A002	        Project description	   Pranavaa Kirupakaran	        22-01-26
-3. A003	        Getting familiar with the needed programming language	Amine Bouras, Charbel Elias, Sami Farhat, Pranavaa Kirupakaran	                                        22-01-26
+Actions Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Add the first set of meetingminutes | Amine Bouras | Jan. 26 | 
+| Work on the project description | Pranavaa Kirupakaran | Jan. 26 | 
+| Get familiar with the various programming languages | Every team member | Jan. 26 | 
 		
 Summary & Discussion of the teamwork:
 What was successful about the group meeting?
