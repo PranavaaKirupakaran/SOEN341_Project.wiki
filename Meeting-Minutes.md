@@ -5,6 +5,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 * **Action Review**: discussing tasks and their progress (in progress vs. completed)
 * **Discussion**: 
 * **Action Items**: assigning tasks to be completed by a given due date
+* **Teamwork Review**: 
 
 **Meeting Log**
 
@@ -35,20 +36,20 @@ Decisions (with rationale, if necessary):
 * Create the official GitHub repository for the project
 * Choose the team’s name: Team Q
 
-Actions Items
+## Actions Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Add the first set of meetingminutes | Amine Bouras | Jan. 26 | 
 | Work on the project description | Pranavaa Kirupakaran | Jan. 26 | 
 | Get familiar with the various programming languages | Every team member | Jan. 26 | 
 		
-Team work Review
-**What was successful about the meeting?**
-* Good contribution from everyone: Everyone proposed to contribute to advance with the critical task 
-* The meeting was efficient we have planned out all future task and assigned a role to every member on the team 
+## Teamwork Review
+**What was successful so far?**
+* Good contribution from everyone, every team member worked to advance the project. 
+* The meeting was efficient, we have planned out all future task, and assigned a role to every member on the team. 
 
-**What can be improved for the next meeting?**
-* Get some more concrete idea of how we will create the website and start it.
+**What can be improved?**
+* It would be ideal to get a more concrete idea of how the web app will be implemented.
 
 # Meeting #2 - Date: Feb. 6
 
@@ -80,10 +81,9 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Look into a potential structure for the web app  | Vraj Patel | Feb. 13 |  
 | Work on at least two user stories | Every team member | Feb. 13 |  
 		
-## Discussion & Summary
-What was successful about the group meeting?
-* Everyone worked properly on the task they were assigned for Sprint 1. 
+## Teamwork Review
+**What was successful so far?**
+* Everyone worked properly on the task/s that they were assigned for Sprint 1. 
 
-## Future Improvements 
-What can be improved for the next group meeting?
-* We have to try to breakdown the work to be done in more specific tasks to stay organised
+**What can be improved?**
+* We have to breakdown the user stories into more specific tasks in order to stay organized.
