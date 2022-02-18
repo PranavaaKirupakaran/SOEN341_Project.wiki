@@ -1,6 +1,10 @@
 The purpose of this page is to keep track of our team interactions, with the most recent meeting listed at the top.
 
 # Meeting #2: February 6
+## Agenda
+Review of actions / activities from previous meeting: (each team member presents progress)
+Action # Comment (complete, incomplete, etc.)
+
 ## Roll call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
@@ -10,10 +14,6 @@ The purpose of this page is to keep track of our team interactions, with the mos
 | Sami Farhat | Attendee | Present |  
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
-
-## Agenda
-Review of actions / activities from previous meeting: (each team member presents progress)
-Action # Comment (complete, incomplete, etc.)
 	
 ## Discussion: 
 Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
