@@ -9,7 +9,7 @@
 Tag is an e-commerce application built on Livewire, a full-stack framework for Laravel that enables a developer to build a dynamic interface that is less complex within the Laravel environment.
 
 # Web App Stack
-The tech stack choice was based on the team members' knowledge of previous languages, namely PHP. As a result, various PHP frameworks were compared including Laravel, Symfony, and CakePHP, to name a few. Lastly, Laravel was chosen due to its popularity, and ability to implement the Model View Controller (MVC) design pattern for web app creation. What is more, Laravel releases are very well documented which facilitate the overall development process.
+The tech stack choice was based on the team members' knowledge of previous languages, namely PHP. As a result, various PHP frameworks were compared including Laravel, Symfony, and CakePHP, to name a few. Finally, Laravel was chosen due to its popularity, and ability to implement the Model View Controller (MVC) design pattern for web app creation. What is more, Laravel releases are very well documented which facilitated our agile development process.
 
 ## Back-End: Laravel 
 Laravel is an open-source PHP framework. It offers a modular packaging system with dependency management. It allowed us to include ready-to-use packages through Composer, a dependency management tool for PHP. Laravel also includes Eloquent, an object relational mapper (ORM) which presents database tables as classes for easier data access and manipulation. Lastly, Laravel includes a command-line interface (CLI) called Artisan which includes a great number of commands that facilitate the development process.
