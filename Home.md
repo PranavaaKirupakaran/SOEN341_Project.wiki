@@ -35,7 +35,7 @@ VSC is a streamlined code editor with extensive support for development operatio
 * **Laravel Blade Spacer**: automatically added spacing to our templating markers.
 
 # Releases
-This project was implemented using the following releases:
+Tag was implemented using the following releases:
 * Laravel Framework 9.0.2
 * Livewire 2.10.2
 * XAMPP: PHP 8.1.2
