@@ -7,11 +7,12 @@ Each meeting follows the same agenda.
 * **To Do**: decisions that need to be made and tasks to complete for the next meeting
 * **Action Items**: assigning tasks to be completed by a given due date
 
-[Meeting #1: Jan. 23](#meeting-1---date-jan-23)
+[Meeting #1 - Date: Jan. 23](#meeting-1---date-jan-23)
 
-[Meeting #2: Feb. 6](#meeting-2---date-feb-6)
+[Meeting #2 - Date: Feb. 6](#meeting-2---date-feb-6)
 
-[Meeting #X: MMM. DD](#meeting-x---date-mmm-dd)
+Make sure to use the following template when adding new meeting minutes.
+[Meeting Template](#meeting-template)
 
 # Meeting #2 - Date: Feb. 6
 Virtual meeting
