@@ -6,17 +6,8 @@ Each meeting follows the same structure:
 * **To Do**: decisions that need to be made and tasks to complete for the next meeting
 * **Action Items**: assigning tasks to be completed by a given due date
 
-[1. Meeting #1](#meeting-#1:)
-
-[2. Meeting #2: February 6](#meeting-2-february-6)
-
-[3. Local Development Environment](#local-development-environment)
-
-[4. Supporting Tools](#supporting-tools)
-
-[5. Releases](#releases)
-
-
+[Meeting #1](#meeting-#1:)
+[Meeting #2: February 6](#meeting-2-february-6)
 
 # Meeting #2 February 6
 Virtual meeting
