@@ -3,7 +3,7 @@
 1. Overview
 2. Web App Stack
 3. Local Development Environment
-4. Design Principles
+4. Supporting Tools
 
 # Overview
 Tag is an e-commerce application built on Livewire, a full-stack framework for Laravel that enables a developer to build a dynamic interface that is less complex within the Laravel environment.
