@@ -8,7 +8,7 @@ Each meeting follows the same structure:
 
 [1. Meeting #1](#meeting-#1:)
 
-[2. Meeting #2](#meeting-#2-february-6)
+[2. Meeting #2](#meeting-2-february-6)
 
 [3. Local Development Environment](#local-development-environment)
 
