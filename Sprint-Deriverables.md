@@ -50,7 +50,7 @@ To view the full list of user stories, visit: [GitHub Issues](https://github.com
 ## Task Breakdown
 In order to properly link tasks to their corresponding user stories, references were created. Futhermore, dependencies were added. Allowing the creation of dependencies between tasks and user stories, allow us to make sure all the tasks associated with a particular user story are completed before allowing a user story to be marked as resolved.
 
-To illustrate, take a look at the following example:
+To illustrate, refer to the following example:
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/tasks.png)
 
 It can be observed that the task has a reference to its corresponding user story. It can also be noted that due to dependencies, the task must be completed before the user story can be closed. 
@@ -72,8 +72,12 @@ Risk: Time risk/ underestimating time required to get sprint requirements done. 
 Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
 
 ## Sprint Planning
+To plan for the upcoming Sprints, milestones for Sprints 2, 3, and 4 were added to track progress on groups of issues or pull requests in the repository. Morever, an agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
 
+To illustrate, refer to the following example:
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/planning.png)
+
+To view the sprint backlogs, visit: [Agile Project Board](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels).
 
 ## Meeting Minutes
 
