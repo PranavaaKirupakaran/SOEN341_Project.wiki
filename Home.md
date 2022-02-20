@@ -1,4 +1,4 @@
-![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/logo.png)
+![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/main.png)
 
 [Overview](#overview)
 
