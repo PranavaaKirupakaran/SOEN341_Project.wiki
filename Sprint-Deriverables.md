@@ -33,7 +33,7 @@
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
 Additionally, descriptions for each label were added to let contributors know which label they should use.
 
-To view the full list of labels and their descriptions, visit: [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels)
+To view the full list of labels and their descriptions, visit: [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels).
 
 ## User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
@@ -43,7 +43,7 @@ Buzzwords, technical terminology, and acronyms were avoid to keep them simple an
 * As a Customer: to encompass the additional features available specifically to customers.
 * As a Seller: to encompass the additional features available specifically for sellers.
 
-To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues), to quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
+To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). In order to quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
 
 ## Task Breakdown
 
