@@ -46,7 +46,9 @@ Buzzwords, technical terminology, and acronyms were avoid to keep them simple an
 To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). To quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
 
 ## Task Breakdown
-In order to properly link tasks to their corresponding user stories, references were created. Futhermore, dependencies were added.
+In order to properly link tasks to their corresponding user stories, references were created. Futhermore, dependencies were added. Allowing the creation of dependencies between tasks and user stories, allow us to make sure all the tasks associated with a particular user story are completed before allowing a user story to be marked as resolved.
+
+To illustrate, take a look at the following example:
 
 ## Story Points
 
