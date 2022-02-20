@@ -24,23 +24,32 @@
 | Task breakdown | Break down these user stories into tasks and create references appropriately |  |  |
 | Story points | Allocate story points to the user stories with explanation |  | Ongoing |  
 | Feature development | Develop at least one feature and implement it, share it and contribute all to the work |  |  |
-| Acceptance Test | Identify at least 2 acceptance test suites for the user stories, make them clear to find and
-link on GitHub |  |  |
-| Risk assessment | Summarize your plan for next sprint |  |  |
+| Acceptance tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub |  |  |
+| Risk assessment |  |  |  |
+| Sprint planning | Summarize your plan for next sprint |  |  |
 | Meeting minutes| Update the meetings minutes |  |  |
 
-## User Story Points
+## Label creation
 
+## User stories
 
-## Risk Assessment and Risk Migitation
+## Task breakdown
 
-risk: Security flaw arises. probability: Low. effect: Catastrophic. solution: assign more people with good knowledge about cyber security to ensure that the website is as secure as possible.
+## Story points
 
-risk: Group member leaves the project. probability: Moderate. effect:Serious. solution: make sure that every group member knows what other members' jobs include.
+## Feature development
 
-risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
+## Acceptance tests
 
-risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
+## Risk assessment and risk migitation
+
+Risk: Security flaw arises. probability: Low. effect: Catastrophic. solution: assign more people with good knowledge about cyber security to ensure that the website is as secure as possible.
+
+Risk: Group member leaves the project. probability: Moderate. effect:Serious. solution: make sure that every group member knows what other members' jobs include.
+
+Risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
+
+Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
 
 ## Sprint Planning
 
