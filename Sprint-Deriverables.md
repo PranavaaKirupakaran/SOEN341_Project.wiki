@@ -34,6 +34,12 @@ Custom labels were created to help us categorize issues, pull requests, and disc
 Additionally, descriptions for each label were added to let contributors know which label they should apply to a specific issue. 
 
 ## User Stories
+User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
+Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining user stories for future sprints, we developed the following:
+* As a User, I want to __ because __**__
+* As an Admin, I want to __ because __**__
+* As a Customer, I want to __ because __**__
+* As a Seller, I want to __ because __**__
 
 ## Task Breakdown
 
