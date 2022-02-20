@@ -58,6 +58,7 @@ It can be observed that the task has a reference to its corresponding user story
 ## Story Points
 
 ## Feature Development
+Will add brief summary at the end of the Sprint. Placeholder for now.
 
 ## Acceptance Tests
 
