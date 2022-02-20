@@ -73,6 +73,8 @@ Risk: insufficient resources to complete the website. probability: Low. effect: 
 
 ## Sprint Planning
 
+![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/planning.png)
+
 ## Meeting Minutes
 
 ## Additional Contributions
