@@ -21,7 +21,7 @@
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
 | Label Creation | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
 | User Stories | Define user stories in the proper format: **As a __, I want to __ because __** |  | Completed |  
-| Task Breakdown | Break down these user stories into tasks and create references appropriately |  |  |
+| Task Breakdown | Break down these user stories into tasks and create references appropriately | Link to: [](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#user-stories) |  |
 | Story Points | Allocate story points to the user stories with explanation |  | Ongoing |  
 | Feature Development | Develop at least one feature and implement it, share it and contribute all to the work |  |  |
 | Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub |  |  |
