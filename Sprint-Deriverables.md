@@ -23,7 +23,7 @@
 | User Stories | Define user stories in the proper format: **As a __, I want to __ because __** |  | Completed |  
 | Task Breakdown | Break down these user stories into tasks and create references appropriately | Link to: [](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#user-stories) |  |
 | Story Points | Allocate story points to the user stories with explanation | Link to: [Explanation](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#story-points)  | Ongoing |  
-| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work |  |  |
+| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#feature-development)  |  |
 | Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub |  |  |
 | Risks |  | Link to: [Risk Assessment](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#risk-assessment) |  |
 | Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#sprint-planning)  |  |
