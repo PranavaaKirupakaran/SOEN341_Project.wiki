@@ -53,7 +53,7 @@ In order to properly link tasks to their corresponding user stories, references 
 To illustrate, take a look at the following example:
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/tasks.png)
 
-It can be observed the task has a reference to its corresponding user story. It can also be noted that due to dependencies, the task must be completed before user story can be closed.
+It can be observed the task has a reference to its corresponding user story. It can also be noted that due to dependencies, the task must be completed before the user story can be closed. 
 
 ## Story Points
 
