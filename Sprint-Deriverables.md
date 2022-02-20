@@ -43,9 +43,10 @@ Buzzwords, technical terminology, and acronyms were avoid to keep them simple an
 * As a Customer: to encompass the additional features available specifically to customers.
 * As a Seller: to encompass the additional features available specifically for sellers.
 
-To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). In order to quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
+To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). To quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
 
 ## Task Breakdown
+In order to properly link tasks to their corresponding user stories, references where created. Futhermore, dependencies were added.
 
 ## Story Points
 
