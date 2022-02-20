@@ -6,10 +6,10 @@
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| GitHub initiation | Create repo and add project contributors | [Project GitHub](https://github.com/PranavaaKirupakaran/SOEN341_Project) | Completed | 
-| README file | Add project description, team members and roles, project approach, and technology | [README.md](https://github.com/PranavaaKirupakaran/SOEN341_Project/edit/main/sprints/sprint%201/README.md)  | Completed |  
-| Task breakdown | Provide 4 user stories with details, including team members' responsibilities (if known)| [Initial User Stories](https://github.com/PranavaaKirupakaran/SOEN341_Project/edit/main/sprints/sprint%201/user%20stories) | Completed |  
-| Commits of all members | Open issues or plan for the next Sprint | [Open issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues) | Completed|   
+| GitHub Initiation | Create repo and add project contributors | [Project GitHub](https://github.com/PranavaaKirupakaran/SOEN341_Project) | Completed | 
+| README File | Add project description, team members and roles, project approach, and technology | [README.md](https://github.com/PranavaaKirupakaran/SOEN341_Project/edit/main/sprints/sprint%201/README.md)  | Completed |  
+| Task Breakdown | Provide 4 user stories with details, including team members' responsibilities (if known)| [Initial User Stories](https://github.com/PranavaaKirupakaran/SOEN341_Project/edit/main/sprints/sprint%201/user%20stories) | Completed |  
+| Commits | Open issues or plan for the next Sprint | [Open issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues) | Completed|   
 
 ### Additional Details
 * Naming Convention for the Meetings Minutes is as follows: <teamName_Sprint#_meetingnumber_meetingdate>
@@ -19,15 +19,15 @@
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| Label creation | Create issues with the label 'User Story' | [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
-| User stories | Define user stories in the proper format: **As a __, I want to __ because __** |  | Completed |  
-| Task breakdown | Break down these user stories into tasks and create references appropriately |  |  |
-| Story points | Allocate story points to the user stories with explanation |  | Ongoing |  
-| Feature development | Develop at least one feature and implement it, share it and contribute all to the work |  |  |
-| Acceptance tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub |  |  |
-| Risk assessment |  |  |  |
-| Sprint planning | Summarize your plan for next sprint |  |  |
-| Meeting minutes| Update the meetings minutes |  |  |
+| Label Creation | Create issues with the label 'User Story' | [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
+| User Stories | Define user stories in the proper format: **As a __, I want to __ because __** |  | Completed |  
+| Task Breakdown | Break down these user stories into tasks and create references appropriately |  |  |
+| Story Points | Allocate story points to the user stories with explanation |  | Ongoing |  
+| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work |  |  |
+| Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub |  |  |
+| Risk Assessment |  |  |  |
+| Sprint Planning | Summarize your plan for next sprint |  |  |
+| Meeting Minutes| Update the meetings minutes | [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
 
 ## Label Creation
 
