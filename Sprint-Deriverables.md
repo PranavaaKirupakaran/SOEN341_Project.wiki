@@ -19,7 +19,7 @@
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| Label Creation | Create issues with the label 'User Story' | [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
+| Label Creation | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
 | User Stories | Define user stories in the proper format: **As a __, I want to __ because __** |  | Completed |  
 | Task Breakdown | Break down these user stories into tasks and create references appropriately |  |  |
 | Story Points | Allocate story points to the user stories with explanation |  | Ongoing |  
@@ -27,7 +27,7 @@
 | Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub |  |  |
 | Risk Assessment |  |  |  |
 | Sprint Planning | Summarize your plan for next sprint |  |  |
-| Meeting Minutes| Update the meetings minutes | [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
+| Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
 
 ## Label Creation
 
