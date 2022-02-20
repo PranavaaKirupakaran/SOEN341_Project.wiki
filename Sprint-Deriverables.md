@@ -17,6 +17,8 @@
 
 # Sprint#2
 
+## Requirements
+
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
 | Label Creation | Create issues with the label 'User Story' | Link to: [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
@@ -29,13 +31,13 @@
 | Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deriverables#sprint-planning)  |  |
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
 
-## Label Creation
+### Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
 Additionally, descriptions for each label were added to let contributors know which label they should use.
 
 To view the full list of labels and their descriptions, visit: [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels).
 
-## User Stories
+### User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
 Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining the upcoming work for future sprints, we developed user stories from the following perspectives:
 * As a User: to encompass the general features avalaible to all of the users of the web app.
@@ -45,18 +47,18 @@ Buzzwords, technical terminology, and acronyms were avoid to keep them simple an
 
 To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). To quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
 
-## Task Breakdown
+### Task Breakdown
 In order to properly link tasks to their corresponding user stories, references were created. Futhermore, dependencies were added. Allowing the creation of dependencies between tasks and user stories, allow us to make sure all the tasks associated with a particular user story are completed before allowing a user story to be marked as resolved.
 
 To illustrate, take a look at the following example:
 
-## Story Points
+### Story Points
 
-## Feature Development
+### Feature Development
 
-## Acceptance Tests
+### Acceptance Tests
 
-## Risk Assessment
+### Risk Assessment
 
 Risk: Security flaw arises. probability: Low. effect: Catastrophic. solution: assign more people with good knowledge about cyber security to ensure that the website is as secure as possible.
 
@@ -66,8 +68,8 @@ Risk: Time risk/ underestimating time required to get sprint requirements done. 
 
 Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
 
-## Sprint Planning
+### Sprint Planning
 
-## Meeting Minutes
+### Meeting Minutes
 
-## Additional Contributions
+### Additional Contributions
