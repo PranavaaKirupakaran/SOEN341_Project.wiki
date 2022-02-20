@@ -16,3 +16,10 @@
 * Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes)
 
 # Sprint#2
+
+risk: Security flaw arises. probability: Low. effect: Catastrophic. solution: assign more people with good knowledge about cyber security to ensure that the website is as secure as possible.
+risk: Group member leaves the project. probability: Moderate. effect:Serious. solution: make sure that every group member knows what other members' jobs include.
+risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
+risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
+
+
