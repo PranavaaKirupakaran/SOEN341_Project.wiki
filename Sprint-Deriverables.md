@@ -31,12 +31,12 @@
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
-Additionally, descriptions for each label were added to let contributors know which label they should apply to a specific issue. 
+Additionally, descriptions for each label were added to let contributors know which label they should use.
 
 ## User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
-Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining user stories for future sprints, we developed them from the following perspectives:
-* As a User: to encompass the general features avalaible to all users of the web app.
+Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining the upcoming work for future sprints, we developed user stories from the following perspectives:
+* As a User: to encompass the general features avalaible to all of the users of the web app.
 * As an Admin: to encompass the additional features available specifically to administrators.
 * As a Customer: to encompass the additional features available specifically to customers.
 * As a Seller: to encompass the additional features available specifically for sellers.
