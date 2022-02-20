@@ -31,6 +31,7 @@
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
+Additionally, descriptions for each label were added to let contributors know which label they should apply to a specific issue. 
 
 ## User Stories
 
