@@ -20,27 +20,14 @@
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
 | Label creation | Create issues with the label 'User Story' | [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
-| User stories | Define user stories in the proper format: As a __, I want to __ because __. |  | Completed |  
-|  |  |  |  
-|  |  |  |  
-
-2. Break down these user stories into tasks and create references appropriately
-3. Allocate story points to the user stories with explanation
-4. Develop at least one feature and implement it, share and contribute all to the work (to be
-tested with TA)
-5. Identify at least 2 acceptance test suites for the user stories, make them clear to find and
-link on GitHub
-6. Identify some risks with importance and consequences and possible countermeasure
-7. Summarize your plan for next sprint (Sprint3 will cover more elaboration on the user
-stories, the implementation and the testing…)
-8. Update the meetings minutes
-
-
-
-
-
-
-
+| User stories | Define user stories in the proper format: **As a __, I want to __ because __** |  | Completed |  
+| Task breakdown | Break down these user stories into tasks and create references appropriately |  |  |
+| Story points | Allocate story points to the user stories with explanation |  | Ongoing |  
+| Feature development | Develop at least one feature and implement it, share it and contribute all to the work |  |  |
+| Acceptance Test | Identify at least 2 acceptance test suites for the user stories, make them clear to find and
+link on GitHub |  |  |
+| Risk assessment | Summarize your plan for next sprint |  |  |
+| Meeting minutes| Update the meetings minutes |  |  |
 
 ## User Story Points
 
