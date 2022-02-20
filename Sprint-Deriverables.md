@@ -29,19 +29,19 @@
 | Sprint planning | Summarize your plan for next sprint |  |  |
 | Meeting minutes| Update the meetings minutes |  |  |
 
-## Label creation
+## Label Creation
 
-## User stories
+## User Stories
 
-## Task breakdown
+## Task Breakdown
 
-## Story points
+## Story Points
 
-## Feature development
+## Feature Development
 
-## Acceptance tests
+## Acceptance Tests
 
-## Risk assessment and risk migitation
+## Risk Assessment
 
 Risk: Security flaw arises. probability: Low. effect: Catastrophic. solution: assign more people with good knowledge about cyber security to ensure that the website is as secure as possible.
 
@@ -52,5 +52,7 @@ Risk: Time risk/ underestimating time required to get sprint requirements done. 
 Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
 
 ## Sprint Planning
+
+## Meeting Minutes
 
 
