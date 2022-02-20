@@ -19,7 +19,7 @@
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| Label creation | Create issues with the label 'User Story' |  | Completed |
+| Label creation | Create issues with the label 'User Story' | [GitHub Labels](https://github.com/PranavaaKirupakaran/SOEN341_Project/labels) | Completed |
 |  |  |  |  
 |  |  |  |  
 |  |  |  |  
