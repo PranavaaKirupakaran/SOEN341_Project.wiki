@@ -30,6 +30,7 @@
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
 
 ## Label Creation
+Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
 
 ## User Stories
 
