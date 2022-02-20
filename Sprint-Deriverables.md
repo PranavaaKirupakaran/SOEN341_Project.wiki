@@ -82,4 +82,4 @@ To view the sprint backlogs, visit: [Agile Project Board](https://github.com/Pra
 ## Meeting Minutes
 
 ## Additional Contributions
-An overview of the tech stack used for the project was added. For more details, visit: visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). 
+An overview of the tech stack used for the project was added. For more details, visit: visit: [Stack Overview](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki). 
