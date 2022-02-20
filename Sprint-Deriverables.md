@@ -51,7 +51,7 @@ To view the full list of user stories, visit: [GitHub Issues](https://github.com
 In order to properly link tasks to their corresponding user stories, references were created. Futhermore, dependencies were added. Allowing the creation of dependencies between tasks and user stories, allow us to make sure all the tasks associated with a particular user story are completed before allowing a user story to be marked as resolved.
 
 To illustrate, take a look at the following example:
-[Tasks](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/tasks.png)
+![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/tasks.png)
 
 ### Story Points
 
