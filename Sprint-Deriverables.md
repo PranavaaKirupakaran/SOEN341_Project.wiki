@@ -35,11 +35,11 @@ Additionally, descriptions for each label were added to let contributors know wh
 
 ## User Stories
 User stories were defined in the proper format: __**As a __, I want to __ because __**__ .
-Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining user stories for future sprints, we developed the following:
-* As a User, I want to __ because __**__
-* As an Admin, I want to __ because __**__
-* As a Customer, I want to __ because __**__
-* As a Seller, I want to __ because __**__
+Buzzwords, technical terminology, and acronyms were avoid to keep them simple and accurate. What is more, as sprint planning took place and we worked on defining user stories for future sprints, we developed them from the following perspectives:
+* As a User: to encompass the general features avalaible to all user of the web app.
+* As an Admin: to encompass the additional features available specifically to administrators.
+* As a Customer: to encompass the additional features available specifically to customers.
+* As a Seller: to encompass the additional features available specifically for sellers.
 
 ## Task Breakdown
 
