@@ -17,7 +17,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
 
-# Team Q - Sprint#1 - Meeting#1 - Meeting Date:Jan. 23
+# TeamQ_Sprint#1_Meeting#1_Meeting Date:Jan. 23
 
 ## Roll call
 | Team Member | Role | Attendance | 
