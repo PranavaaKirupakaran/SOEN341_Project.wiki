@@ -78,10 +78,16 @@ Will add brief summary at the end of the Sprint. Placeholder for now.
 
 ## Risk Assessment
 
-To view a full list of the risks identified so far, visit:[Risks](https://bit.ly/Sprint-2-Risk-Analysis)
+Risks were identified by carefully evaluation each user story. Once the risks were identified, possible consequences, and countermeasures were listed as well. Finally, a risk matrix was used to properly classify the risk according to its probability and overall impact. In this manner, we were able to quickly identify the importance of each risk that was discussed.
+ 
+To view a full list of the risks identified so far, visit: [Risks](https://bit.ly/Sprint-2-Risk-Analysis).
 
-Additionally, we discussed risk associated with the overall development of project including:
-* Risk: Group member leaves the project. Probability: Medium. Impact: High. solution: make sure that every group member knows what other members' jobs include.
+Additionally, we also discussed the risks associated with the overall project including:
+
+
+* Risk: Group member leaves the project. 
+Probability: Medium. 
+Impact: High. solution: make sure that every group member knows what other members' jobs include.
 * Risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
 * Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
 
