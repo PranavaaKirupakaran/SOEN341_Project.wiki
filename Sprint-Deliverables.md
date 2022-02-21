@@ -1,6 +1,6 @@
 ![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/deliverables.png)
 
-# Sprint#1
+# Sprint 1
 
 ## Requirements
 
@@ -15,7 +15,7 @@
 * Naming Convention for the Meetings Minutes is as follows: <teamName_Sprint#_meetingnumber_meetingdate>
 * Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes)
 
-# Sprint#2
+# Sprint 2
 
 ## Requirements
 
