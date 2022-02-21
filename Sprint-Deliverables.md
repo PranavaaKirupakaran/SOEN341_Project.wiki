@@ -27,7 +27,7 @@
 | Story Points | Allocate story points to the user stories with explanation | Link to: [Planning Poker Explanation](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#story-points)  | Completed |  
 | Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#feature-development)  |  |
 | Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Test](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing) Link to: [Explanation](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#acceptance-tests) | Completed |
-| Risks | Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Assessment](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#risk-assessment) |  |
+| Risks | Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Assessment](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#risk-assessment) | Completed |
 | Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#sprint-planning)  | Completed |
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
 
