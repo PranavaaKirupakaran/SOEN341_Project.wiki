@@ -78,7 +78,7 @@ Will add brief summary at the end of the Sprint. Placeholder for now.
 
 ## Risk Assessment
 
-[To view a full list of the risks identified so far, visit: ](https://bit.ly/Sprint-2-Risk-Analysis)
+To view a full list of the risks identified so far, visit:[Risks](https://bit.ly/Sprint-2-Risk-Analysis)
 
 Additionally, we discussed risk associated with the overall development of project including:
 * Risk: Group member leaves the project. Probability: Medium. Impact: High. solution: make sure that every group member knows what other members' jobs include.
