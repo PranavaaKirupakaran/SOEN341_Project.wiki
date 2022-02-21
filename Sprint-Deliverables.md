@@ -83,12 +83,10 @@ Risks were identified by carefully evaluation each user story. Once the risks we
 To view a full list of the risks identified so far, visit: [Risks](https://bit.ly/Sprint-2-Risk-Analysis).
 
 Additionally, we also discussed the risks associated with the overall project including:
-| Risk | Level | Probability | Impact | |
-| ------------------- | ------------------- |  ------------------- | ------------------- ||
-|Team member leaves the project. | ------------------- | Medium | High | make sure that every group member knows what other members' jobs include.|
-
-* Risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
-* Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
+| Risk | Probability | Impact | Level | Countermeasure |
+| ------------------- | ------------------- |  ------------------- | ------------------- |
+| A team member leaves the project. | Medium | High |  | Ensure documentation is up to date. |
+| Underestimating the time required to complete a Sprint | Low | High |  | Carefully estimate story points and consider worst case scenarios. |
 
 ## Sprint Planning
 To plan for the upcoming Sprints, milestones for Sprints 2, 3, and 4 were added to track progress on groups of issues or pull requests in the repository. Morever, an agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
