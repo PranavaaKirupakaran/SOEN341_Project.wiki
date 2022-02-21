@@ -78,13 +78,12 @@ Will add brief summary at the end of the Sprint. Placeholder for now.
 
 ## Risk Assessment
 
-Risk: Security flaw arises. probability: Low. effect: Catastrophic. solution: assign more people with good knowledge about cyber security to ensure that the website is as secure as possible.
+[To view a full list of the risks identified so far, visit: ](https://bit.ly/Sprint-2-Risk-Analysis)
 
-Risk: Group member leaves the project. probability: Moderate. effect:Serious. solution: make sure that every group member knows what other members' jobs include.
-
-Risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
-
-Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
+Additionally, we discussed risk associated with the overall development of project including:
+* Risk: Group member leaves the project. Probability: Medium. Impact: High. solution: make sure that every group member knows what other members' jobs include.
+* Risk: Time risk/ underestimating time required to get sprint requirements done. probability: Low. effect: Moderate. solution: assign more time than you think is required to get sprint requirements done.
+* Risk: insufficient resources to complete the website. probability: Low. effect: Serious. solution: make sure that all resources required to finish the product are available on time.
 
 ## Sprint Planning
 To plan for the upcoming Sprints, milestones for Sprints 2, 3, and 4 were added to track progress on groups of issues or pull requests in the repository. Morever, an agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
