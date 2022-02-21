@@ -82,8 +82,7 @@ Risks were identified by carefully evaluating each user story. Once the risks we
  
 To view a full list of the risks identified so far, visit: [Risks](https://bit.ly/Sprint-2-Risk-Analysis).
 
-Please refer to the following risk matrix for reference:
-
+Please refer to the following risk matrix for reference: will add the matrix shortly.
 
 Additionally, the team also discussed the risks associated with the overall project including:
 | Risk | Probability | Impact | Level | Countermeasure |
