@@ -69,7 +69,7 @@ User Story #1 is related to creating a registration form, overall the team agree
 
 Once consensus was achieved, the team started playing Planning Poker. Each story was read, and a discussion took place. Everyone provided an estimate and voting took place to decide on the final story points allocated to each user story. 
 
-The process including looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points accordingly.
+The process did include looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points labels accordingly.
 
 ## Feature Development
 Will add brief summary at the end of the Sprint. Placeholder for now.
