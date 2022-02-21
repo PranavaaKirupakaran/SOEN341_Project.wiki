@@ -87,7 +87,7 @@ Please refer to the following risk matrix for reference: will add the matrix sho
 Additionally, the team also discussed the risks associated with the overall project including:
 | Risk | Probability | Impact | Level | Countermeasure |
 | ------------------- | ------------------- |  ------------------- | ------------------- | ------------------- |
-| Underestimating the time required to complete a Sprint | Low | High | Low | Carefully estimate story points and consider worst case scenarios. |
+| Underestimating the time required to complete a Sprint. | Low | High | Low | Carefully estimate story points and consider worst case scenarios. |
 | A team member leaves the project. | Medium | High | Medium | Ensure documentation is up-to-date. |
 
 ## Sprint Planning
