@@ -82,11 +82,14 @@ Risks were identified by carefully evaluating each user story. Once the risks we
  
 To view a full list of the risks identified so far, visit: [Risks](https://bit.ly/Sprint-2-Risk-Analysis).
 
+Please refer to the following risk matrix for reference:
+
+
 Additionally, the team also discussed the risks associated with the overall project including:
 | Risk | Probability | Impact | Level | Countermeasure |
 | ------------------- | ------------------- |  ------------------- | ------------------- | ------------------- |
-| Underestimating the time required to complete a Sprint | Low | High |  | Carefully estimate story points and consider worst case scenarios. |
-| A team member leaves the project. | Medium | High |  | Ensure documentation is up to date. |
+| Underestimating the time required to complete a Sprint | Low | High | Low | Carefully estimate story points and consider worst case scenarios. |
+| A team member leaves the project. | Medium | High | Medium | Ensure documentation is up-to-date. |
 
 ## Sprint Planning
 To plan for the upcoming Sprints, milestones for Sprints 2, 3, and 4 were added to track progress on groups of issues or pull requests in the repository. Morever, an agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
