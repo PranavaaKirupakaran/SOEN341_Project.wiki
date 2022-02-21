@@ -56,6 +56,20 @@ Please refer to the following example:
 It can be observed that the task has a reference to its corresponding user story. It can also be noted that due to dependencies, the task must be completed before the user story can be closed. 
 
 ## Story Points
+In an effort to obtain user story estimates, the team used an agile estimating and planning technique called Planning Poker.
+
+### Planning Poker
+Planning poker can be defined as a gamified consensus-based technique used by development teams to estimate their product backlogs. The goal was to get estimates that would help determine how much work can be done during a sprint.  
+
+We used a series of cards with the following numbers on each card: 1, 2, 3, 5, 8, 13. These cards were used to estimate the story points for each user story. Before starting, the team needed to have a reference in regards to which stories should be worth a 2 and a 5. To start, we picked two stories from the backlog:
+* User Story #1: As a User, I want to be able to have my own profile because it will allow me to store personal information for future use.
+* User Story #3: As a User, I want to browse through the product catalogue because it will allow me to see all the options available for me. 
+
+User Story #1 is related to creating a registration form, overall the team agreed that stories involving simple forms and operations should be worth 2 story points. In contrast, User Story #3 requires additional operations to manipulate the database. In this case, the team agreed that this kind of story should be worth 5 story points. 
+
+Once consensus was achieved, the team started playing Planning Poker. Each story was read, and a discussion took place. Everyone provided an estimate and voting took place to decide on the final story points allocated to each user story. 
+
+The process including looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points accordingly.
 
 ## Feature Development
 Will add brief summary at the end of the Sprint. Placeholder for now.
