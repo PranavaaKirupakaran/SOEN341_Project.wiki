@@ -132,7 +132,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have some uncertainty concerning the way the website is going to look visually.
 
-# Team Q_Sprint#2_Meeting#2_MeetingDate:Feb. 18
+# Team Q_Sprint#2_Meeting#3_MeetingDate:Feb. 18
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -172,7 +172,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * Stick to the discussion topic to make our meetings as efficient as possible.
 
-# Team Q_Sprint#2_Meeting#2_MeetingDate:Feb. 20
+# Team Q_Sprint#2_Meeting#4_MeetingDate:Feb. 20
 
 ## Roll call
 | Team Member | Role | Attendance | 
