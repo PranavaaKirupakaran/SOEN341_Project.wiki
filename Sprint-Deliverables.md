@@ -29,7 +29,7 @@
 | Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing) Link to: [Methodology](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#acceptance-tests) | Completed |
 | Risks | Identify some risks with importance and consequences and possible countermeasure | Link to: [Risk Assessment](https://bit.ly/Sprint-2-Risk-Analysis) More details: [Discussion](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#risk-assessment) | Completed |
 | Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#sprint-planning)  | Completed |
-| Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) |  |
+| Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Completed |
 
 ## Label Creation
 Custom labels were created to help us categorize issues, pull requests, and discussions. The labels were grouped by color, according to broad themes.
