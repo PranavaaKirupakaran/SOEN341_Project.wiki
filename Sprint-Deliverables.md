@@ -67,7 +67,7 @@ Once consensus was achieved, the team started playing Planning Poker. Each story
 The process did include looking at tasks as well in order to get a deeper understanding. Lastly, GitHub allowed the team to assign story points labels accordingly.
 
 ## Feature Development
-Will add brief summary at the end of the Sprint. Placeholder for now.
+For Sprint 2, we worked on various features: Log In and Registration (for all user categories), including the creation of individual dashboards, Browsing of products, and the Shopping Cart.
 
 ## Acceptance Tests
 Acceptance tests were created considering both success and failure scenarios. 
