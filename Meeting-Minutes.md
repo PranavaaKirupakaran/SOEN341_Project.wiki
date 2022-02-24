@@ -4,8 +4,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 
 **Meeting Agenda**
 * **Roll Call**: taking attendance
-* **Action Review**: discussing tasks and their progress (in progress vs. completed)
-* **Discussion**: 
+* **Round Table**: discussing tasks and their progress (in progress vs. completed)
 * **Action Items**: assigning tasks to be completed by a given due date
 * **Review**: identifying possible process improvements
 
@@ -22,7 +21,7 @@ Make sure to use the following template when adding new meeting minutes:
 
 # TeamQ_Sprint1_Meeting1_MeetingDate_Jan23
 
-## Roll call
+## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
 | Amine Bouras | Minute Taker | Present | 
@@ -32,30 +31,30 @@ Make sure to use the following template when adding new meeting minutes:
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
 	
-## Team Discussion: 
-* Divide the roles of each team member and assign them a task
-* Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
-* Create the official GitHub repository for the project
-* Choose the team’s name: Team Q
+## Round Table 
+* Assigned roles to each team member as well as a starter task
+* Chose the tech stack: HTML, CSS, JavaScript, and PHP
+* Created the official GitHub repository for the project
+* Kept the team’s name as Team Q
 
-## Actions Items
+## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Add the first set of meetingminutes | Amine Bouras | Jan. 26 | 
 | Work on the project description | Pranavaa Kirupakaran | Jan. 26 | 
 | Get familiar with the various programming languages | Every team member | Jan. 26 | 
 		
-## Teamwork Review
+## Review
 **What was successful so far?**
-* Good contribution from everyone, every team member worked to advance the project. 
-* The meeting was efficient, we have planned out all future task, and assigned a role to every member on the team. 
+* Good contribution from everyone, every team member worked to advance the project
+* Efficient planning and time management 
 
 **What can be improved?**
 * It would be ideal to get a more concrete idea of how the web app will be implemented.
 
 # TeamQ_Sprint2_Meeting2_MeetingDate_Feb06
 
-## Roll call
+## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
 | Amine Bouras | Minute Taker | Present | 
@@ -65,34 +64,28 @@ Make sure to use the following template when adding new meeting minutes:
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
 	
-## Discussion: 
-Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
-* We did a retrospective on the first sprint and the task each of us performed.
-* Worked on some adjustment concerning the TA's feedback on our work so far.
+## Round Table
+* Retrospective for Sprint 1 took place, the team made a commitment to work on some adjustments brought up by the Product Owner (TA)
+* Decided on the user stories for Sprint 2, namely user stories related to the login page and browsing of products
+* Agreed to conduct research into PHP frameworks for web app development
 
-## Team Discussion:
-* Divide the work for Sprint 2.
-* Decide on what user stories we would be mainly working on for sprint 2 (login page, shopping cart).
-* Create the website's base structure during the first week.
-* JavaScript will be used for the login page and PHP for the data.
-
-## Actions Items
+## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the minute meeting and adjust them | Amine Bouras | Feb. 13 | 
 | Look into a potential structure for the web app  | Vraj Patel | Feb. 13 |  
 | Work on at least two user stories | Every team member | Feb. 13 |  
 		
-## Teamwork Review
+## Review
 **What was successful so far?**
-* Everyone worked properly on the task/s that they were assigned for Sprint 1. 
+* Everyone worked on the task/s that they were assigned for Sprint 1. 
 
 **What can be improved?**
-* We have to breakdown the user stories into more specific tasks in order to stay organized.
+* User stories needed to be divided into more specific tasks
 
 # TeamQ_Sprint2_Meeting3_MeetingDate_Feb13
 
-## Roll call
+## Roll Call
 | Team Member | Role | Attendance | 
 | ------------------- | ------------------- |  ------------------- | 
 | Amine Bouras | Minute Taker | Present | 
@@ -100,18 +93,19 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Charbel Elias | Attendee | Present |  
 | Sami Farhat | Attendee | Present |  
 | Mira Aji | Attendee | Present |  
-| Vraj Patel | Attendee | Present |  
+| Vraj Patel | Attendee | Present | 
+| Grecia O'Brien | Attendee | Present |  
 	
 ## Discussion: 
 Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
 * We gave each team member a task to work on for Sprint 2.
 * We also chose what user story we would mainly work on during Sprint 2.
 
-## Team Discussion:
-*Decided to make a new website with the Laravel framework.
-*Set-up the work environment of every team member (Laravel framework).
-*Create a database with fake information to populate our website
-*Chose to focus on the login page user story for Sprint 2.
+## Discussion:
+* Decided to make a new website with the Laravel framework.
+* Set-up the work environment of every team member (Laravel framework).
+* Create a database with fake information to populate our website
+* Chose to focus on the login page user story for Sprint 2.
 
 ## Actions Items
 | Items | Assignee | Due date | 
@@ -181,25 +175,21 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
 	
-## Discussion: 
-Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
-* Is everyone working on their assigned task.
-* Is the GitHub more detailed and more well organized.
-* Work on story point and acceptance test.
+## Round Table
+* Progress updates 
+* GitHub repo re-organized to add more details
+* Story points allocated to different user stories
+* Acceptance tests were created, the team decided to keep working on additional acceptance tests
 
-## Decisions (with rationale, if necessary):
-*We allocated story point for the different user stories.
-*We created acceptance test for some user stories and assigned more to be done.
-
-## Actions Items
+## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the meeting minutes and adjust them | Amine Bouras | Feb. 23 | 
 | Add more acceptance tests | Everyone | Feb. 22 |  
-| Review acceptance test and story points | Grecia | Feb. 23 |
-| Do the risk management | Mira Grecia| Feb. 22 |
+| Review acceptance tests and story points | Grecia | Feb. 23 |
+| Carry out risk assessment | Mira Grecia| Feb. 22 |
 		
-## Teamwork Review
+## Review
 **What was successful so far?**
 * Most requireents for Sprint 2 were properly completed.
 * The assigned tasks are advancing as planned.
