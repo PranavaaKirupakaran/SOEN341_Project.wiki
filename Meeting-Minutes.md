@@ -56,7 +56,7 @@ Decisions (with rationale, if necessary):
 **What can be improved?**
 * It would be ideal to get a more concrete idea of how the web app will be implemented.
 
-# Team Q_Sprint#2_Meeting#1_MeetingDate_Feb06
+# TeamQ_Sprint#2_Meeting#2_MeetingDate_Feb06
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -93,7 +93,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have to breakdown the user stories into more specific tasks in order to stay organized.
 
-# Team Q_Sprint#2_Meeting#2_MeetingDate_Feb13
+# TeamQ_Sprint#2_Meeting#2_MeetingDate_Feb13
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -132,7 +132,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have some uncertainty concerning the way the website is going to look visually.
 
-# Team Q_Sprint#2_Meeting#3_MeetingDate:Feb. 18
+# TeamQ_Sprint#2_Meeting#3_MeetingDate_Feb18
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -172,7 +172,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * Stick to the discussion topic to make our meetings as efficient as possible.
 
-# Team Q_Sprint#2_Meeting#4_MeetingDate:Feb. 20
+# TeamQ_Sprint#2_Meeting#5_MeetingDate_Feb20
 
 ## Roll call
 | Team Member | Role | Attendance | 
