@@ -4,9 +4,9 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 
 **Meeting Agenda**
 * **Roll Call**: taking attendance
-* **Round Table**: discussing tasks and their progress (in progress vs. completed)
-* **Action Items**: assigning tasks to be completed by a given due date
-* **Review**: identifying possible process improvements
+* **Round Table**: discussing issues, taking decisions, monitoring progress (in progress vs. done)
+* **Action Items**: assigning tasks to be completed by the following week
+* **Retrospective**: looking back and identifying possible process improvements
 
 **Meeting Log**
 
@@ -44,9 +44,9 @@ Make sure to use the following template when adding new meeting minutes:
 | Work on the project description | Pranavaa Kirupakaran | Jan. 26 | 
 | Get familiar with the various programming languages | Every team member | Jan. 26 | 
 		
-## Review
+## Retrospective
 **What was successful so far?**
-* Good contribution from everyone, every team member worked to advance the project
+* Good contribution from everyone, every team member worked to further the project
 * Efficient planning and time management 
 
 **What can be improved?**
@@ -66,8 +66,8 @@ Make sure to use the following template when adding new meeting minutes:
 	
 ## Round Table
 * Retrospective for Sprint 1 took place, the team made a commitment to work on some adjustments brought up by the Product Owner (TA)
-* Decided on the user stories for Sprint 2, namely user stories related to the login page and browsing of products
-* Agreed to conduct research into PHP frameworks for web app development
+* Decided on the user stories for Sprint 2, namely the user stories related to the login page and browsing of products
+* Agreed to conduct research regarding possible PHP frameworks for web app development
 
 ## Action Items
 | Items | Assignee | Due date | 
@@ -76,12 +76,12 @@ Make sure to use the following template when adding new meeting minutes:
 | Look into a potential structure for the web app  | Vraj Patel | Feb. 13 |  
 | Work on at least two user stories | Every team member | Feb. 13 |  
 		
-## Review
+## Retrospective
 **What was successful so far?**
 * Everyone worked on the task/s that they were assigned for Sprint 1. 
 
 **What can be improved?**
-* User stories needed to be divided into more specific tasks
+* User stories need to be divided into more specific tasks
 
 # TeamQ_Sprint2_Meeting3_MeetingDate_Feb13
 
@@ -100,8 +100,6 @@ Make sure to use the following template when adding new meeting minutes:
 Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
 * We gave each team member a task to work on for Sprint 2.
 * We also chose what user story we would mainly work on during Sprint 2.
-
-## Discussion:
 * Decided to make a new website with the Laravel framework.
 * Set-up the work environment of every team member (Laravel framework).
 * Create a database with fake information to populate our website
@@ -115,13 +113,12 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Break down of the user story | Pranavaa | Grecia | Amine | Sami | Feb. 18 |  
 | Get the login page working | Grecia | Vraj | Feb.18 |
 		
-## Teamwork Review
+## Retrospective
 **What was successful so far?**
-* We finally agreed on a framework to work on for out website.
-* Everyone is keeping up with the assigned tasks.
+* Framework choice was appropiate, Laravel provided multiple built-in functionalities that facilitated the development process 
 
 **What can be improved?**
-* We have some uncertainty concerning the way the website is going to look visually.
+* Sketches regarding the final UI of the app are needed for visualization purposes
 
 # TeamQ_Sprint2_Meeting4_MeetingDate_Feb18
 
@@ -135,18 +132,12 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
 	
-## Discussion: 
-Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
-* Is the login page feature working properly and if not figure out a solution.
-* Change the GitHub's organization.
+## Round Table
+* Refactored previous user stories 
+* Understood how to correctly assign story points
+* Set up local development environment for each team member took place 
 
-## Decisions (with rationale, if necessary):
-*Refactor the whole GitHub and correct the mistakes from Sprint 1.
-*Start working on the acceptance test for each user story.
-*Correctly understand the story points and how to correctly use them.
-*Fix the working environment of some team mates. 
-
-## Actions Items
+## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the minute meeting and adjust them | Amine Bouras | Feb. 20 | 
@@ -155,13 +146,12 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Fix the work environment | everyone | Feb. 20 |
 | Assign different issues to team member | everyone | Feb. 20 |
 		
-## Teamwork Review
+## Retrospective
 **What was successful so far?**
-* The login page seems to work accordingly.
-* We got some feedback from our TA which gave the opportunity to correct our mistakes.
+* On track to deliver Sprint 2
 
 **What can be improved?**
-* Stick to the discussion topic to make our meetings as efficient as possible.
+* Feedback from the Product Owner (TA) indicated we needed to improve on following naming convention, additionally, user stories needed to be added along with their corresponding tasks 
 
 # TeamQ_Sprint2_Meeting5_MeetingDate_Feb20
 
@@ -176,7 +166,6 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Vraj Patel | Attendee | Present |  
 	
 ## Round Table
-* Progress updates 
 * GitHub repo re-organized to add more details
 * Story points allocated to different user stories
 * Acceptance tests were created, the team decided to keep working on additional acceptance tests
@@ -189,10 +178,10 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Review acceptance tests and story points | Grecia | Feb. 23 |
 | Carry out risk assessment | Mira Grecia| Feb. 22 |
 		
-## Review
+## Retrospective
 **What was successful so far?**
-* Most requireents for Sprint 2 were properly completed.
-* The assigned tasks are advancing as planned.
+* Sprint 2 requirements were successfully completed
+* Planning for upcoming Sprints has been finalized
 
 **What can be improved?**
-* Find a better time for everyone to meet. 
+* Meeting frequency could be increased provided that we can find a time that works for everyone
