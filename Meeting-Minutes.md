@@ -93,7 +93,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have to breakdown the user stories into more specific tasks in order to stay organized.
 
-# TeamQ_Sprint#2_Meeting#2_MeetingDate_Feb13
+# TeamQ_Sprint#2_Meeting#3_MeetingDate_Feb13
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -132,7 +132,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have some uncertainty concerning the way the website is going to look visually.
 
-# TeamQ_Sprint#2_Meeting#3_MeetingDate_Feb18
+# TeamQ_Sprint#2_Meeting#4_MeetingDate_Feb18
 
 ## Roll call
 | Team Member | Role | Attendance | 
