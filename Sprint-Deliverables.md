@@ -72,7 +72,7 @@ Will add brief summary at the end of the Sprint. Placeholder for now.
 ## Acceptance Tests
 Acceptance tests were created considering both success and failure scenarios. 
 
-To view a list of acceptance tests, visit: [Acceptance Tests (https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing)
+To view a list of acceptance tests, visit: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing)
 
 ## Risk Assessment
 
