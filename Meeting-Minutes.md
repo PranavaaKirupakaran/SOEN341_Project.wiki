@@ -78,7 +78,7 @@ Make sure to use the following template when adding new meeting minutes:
 		
 ## Retrospective
 **What was successful so far?**
-* Everyone worked on the task/s that they were assigned for Sprint 1. 
+* Everyone worked on the task/s that they were assigned for Sprint 1 
 
 **What can be improved?**
 * User stories need to be divided into more specific tasks
@@ -100,7 +100,7 @@ Make sure to use the following template when adding new meeting minutes:
 * Decided to use Laravel as a framework
 * Set up the local development environment of each team member
 * Created a database with random data for testing purposes 
-* Went over the user stories that would be delivered for Sprint 2.
+* Went over the user stories that would be delivered for Sprint 2
 
 ## Action Items
 | Items | Assignee | Due date | 
