@@ -96,14 +96,11 @@ Make sure to use the following template when adding new meeting minutes:
 | Vraj Patel | Attendee | Present | 
 | Grecia O'Brien | Attendee | Present |  
 	
-## Discussion: 
-Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
-* We gave each team member a task to work on for Sprint 2.
-* We also chose what user story we would mainly work on during Sprint 2.
-* Decided to make a new website with the Laravel framework.
-* Set-up the work environment of every team member (Laravel framework).
-* Create a database with fake information to populate our website
-* Chose to focus on the login page user story for Sprint 2.
+## Round Table
+* Decided to use Laravel as a framework
+* Set up the local development environment of each team member
+* Set up a database with random data for testing purposes 
+* Went over the user stories that would be delivered for Sprint 2.
 
 ## Actions Items
 | Items | Assignee | Due date | 
@@ -133,9 +130,8 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Vraj Patel | Attendee | Present |  
 	
 ## Round Table
-* Refactored previous user stories 
+* Refactored spme of our previous user stories 
 * Understood how to correctly assign story points
-* Set up local development environment for each team member took place 
 
 ## Action Items
 | Items | Assignee | Due date | 
@@ -148,7 +144,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 		
 ## Retrospective
 **What was successful so far?**
-* On track to deliver Sprint 2
+* On track to deliver items for Sprint 2
 
 **What can be improved?**
 * Feedback from the Product Owner (TA) indicated we needed to improve on following naming convention, additionally, user stories needed to be added along with their corresponding tasks 
@@ -164,10 +160,11 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 | Sami Farhat | Attendee | Present |  
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
+| Grecia O'Brien | Attendee | Present |  
 	
 ## Round Table
-* GitHub repo re-organized to add more details
-* Story points allocated to different user stories
+* GitHub repo was re-organized 
+* Story points allocated to different user stories (planning poker)
 * Acceptance tests were created, the team decided to keep working on additional acceptance tests
 
 ## Action Items
