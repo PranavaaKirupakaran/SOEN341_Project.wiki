@@ -94,7 +94,7 @@ To view the sprint backlogs, visit: [Agile Project Board](https://github.com/Pra
 
 ## Meeting Minutes
 
-To view all our meeting log, visit: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes).
+To view all of our minutes, visit: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes).
 
 ## Additional Contributions
 An overview of the tech stack used for the project was added. For more details, visit: [App Overview](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Ecommerce-App-Overview). 
