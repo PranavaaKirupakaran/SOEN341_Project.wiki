@@ -68,7 +68,7 @@ For Sprint 2, we worked on various features: Log In and Registration (for all us
 ## Acceptance Tests
 Acceptance tests were created considering both success and failure scenarios. 
 
-To view a list of acceptance tests, visit: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing)
+To view a list of acceptance tests, visit: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing).
 
 ## Risk Assessment
 
@@ -94,7 +94,7 @@ To view the sprint backlogs, visit: [Agile Project Board](https://github.com/Pra
 
 ## Meeting Minutes
 
-To view all our meeting log, visit: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes)
+To view all our meeting log, visit: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes).
 
 ## Additional Contributions
 An overview of the tech stack used for the project was added. For more details, visit: [App Overview](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Ecommerce-App-Overview). 
