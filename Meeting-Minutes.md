@@ -7,7 +7,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 * **Action Review**: discussing tasks and their progress (in progress vs. completed)
 * **Discussion**: 
 * **Action Items**: assigning tasks to be completed by a given due date
-* **Teamwork Review**: 
+* **Review**: identifying possible process improvements
 
 **Meeting Log**
 
@@ -32,10 +32,7 @@ Make sure to use the following template when adding new meeting minutes:
 | Mira Aji | Attendee | Present |  
 | Vraj Patel | Attendee | Present |  
 	
-Discussion: (based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion)
-* There was no previous meeting.
-
-Decisions (with rationale, if necessary):
+## Team Discussion: 
 * Divide the roles of each team member and assign them a task
 * Choose the possible programming language that might be used during the project (JavaScript, PHP, HTML,CSS, BOOTSRAP, VS CODE)
 * Create the official GitHub repository for the project
@@ -73,8 +70,8 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 * We did a retrospective on the first sprint and the task each of us performed.
 * Worked on some adjustment concerning the TA's feedback on our work so far.
 
-## Decisions (with rationale, if necessary):
-* Divide the work for sprint 2.
+## Team Discussion:
+* Divide the work for Sprint 2.
 * Decide on what user stories we would be mainly working on for sprint 2 (login page, shopping cart).
 * Create the website's base structure during the first week.
 * JavaScript will be used for the login page and PHP for the data.
@@ -107,14 +104,14 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 	
 ## Discussion: 
 Based on last week’s progress, identify the key topics to be discussed as a group and assign time for discussion.
-* We gave each team member a task to work on for sprint 2.
-* We also chose what user story we would mainly work on during sprint 2.
+* We gave each team member a task to work on for Sprint 2.
+* We also chose what user story we would mainly work on during Sprint 2.
 
-## Decisions (with rationale, if necessary):
+## Team Discussion:
 *Decided to make a new website with the Laravel framework.
 *Set-up the work environment of every team member (Laravel framework).
 *Create a database with fake information to populate our website
-*Chose to focus on the login page user story for sprint 2.
+*Chose to focus on the login page user story for Sprint 2.
 
 ## Actions Items
 | Items | Assignee | Due date | 
@@ -150,7 +147,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 * Change the GitHub's organization.
 
 ## Decisions (with rationale, if necessary):
-*Refactor the whole GitHub and correct the mistakes from sprint 1.
+*Refactor the whole GitHub and correct the mistakes from Sprint 1.
 *Start working on the acceptance test for each user story.
 *Correctly understand the story points and how to correctly use them.
 *Fix the working environment of some team mates. 
