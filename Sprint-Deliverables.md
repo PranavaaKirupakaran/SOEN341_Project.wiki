@@ -48,12 +48,7 @@ Buzzwords, technical terminology, and acronyms were avoid to keep them simple an
 To view the full list of user stories, visit: [GitHub Issues](https://github.com/PranavaaKirupakaran/SOEN341_Project/issues). To quickly identify user stories, note that all of them have the corresponding User Story label applied to them. 
 
 ## Task Breakdown
-In order to properly link tasks to their corresponding user stories, references were created. Futhermore, dependencies were added. Allowing the creation of dependencies between tasks and user stories, allow us to make sure all the tasks associated with a particular user story are completed before allowing a user story to be marked as resolved.
-
-Please refer to the following example:
-![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/tasks.png)
-
-It can be observed that the task has a reference to its corresponding user story. It can also be noted that due to dependencies, the task must be completed before the user story can be closed. 
+In order to properly link tasks to their corresponding user stories, references were created. 
 
 ## Story Points
 In an effort to obtain user story estimates, the team used an agile estimating and planning technique called Planning Poker.
