@@ -20,7 +20,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
 
-# TeamQ_Sprint#1_Meeting#1_MeetingDate_Jan23
+# TeamQ_Sprint1_Meeting1_MeetingDate_Jan23
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -53,7 +53,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 * It would be ideal to get a more concrete idea of how the web app will be implemented.
 
-# TeamQ_Sprint#2_Meeting#2_MeetingDate_Feb06
+# TeamQ_Sprint2_Meeting2_MeetingDate_Feb06
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -90,7 +90,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have to breakdown the user stories into more specific tasks in order to stay organized.
 
-# TeamQ_Sprint#2_Meeting#3_MeetingDate_Feb13
+# TeamQ_Sprint2_Meeting3_MeetingDate_Feb13
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -129,7 +129,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have some uncertainty concerning the way the website is going to look visually.
 
-# TeamQ_Sprint#2_Meeting#4_MeetingDate_Feb18
+# TeamQ_Sprint2_Meeting4_MeetingDate_Feb18
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -169,7 +169,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * Stick to the discussion topic to make our meetings as efficient as possible.
 
-# TeamQ_Sprint#2_Meeting#5_MeetingDate_Feb20
+# TeamQ_Sprint2_Meeting5_MeetingDate_Feb20
 
 ## Roll call
 | Team Member | Role | Attendance | 
