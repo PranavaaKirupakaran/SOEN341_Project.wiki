@@ -102,7 +102,7 @@ Make sure to use the following template when adding new meeting minutes:
 * Set up a database with random data for testing purposes 
 * Went over the user stories that would be delivered for Sprint 2.
 
-## Actions Items
+## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the minute meeting and adjust them | Amine Bouras | Feb. 18 | 
