@@ -33,24 +33,24 @@ Make sure to use the following template when adding new meeting minutes:
 	
 ## Round Table 
 * Assigned roles to each team member as well as a starter task
-* Chose the tech stack: HTML, CSS, JavaScript, and PHP
+* Chose the tech stack - HTML, CSS, JavaScript, and PHP
 * Created the official GitHub repository for the project
 * Kept the team’s name as Team Q
 
 ## Action Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
-| Add the first set of meetingminutes | Amine Bouras | Jan. 26 | 
+| Add the first set of meeting minutes | Amine Bouras | Jan. 26 | 
 | Work on the project description | Pranavaa Kirupakaran | Jan. 26 | 
 | Get familiar with the various programming languages | Every team member | Jan. 26 | 
 		
 ## Retrospective
 **What was successful so far?**
-* Good contribution from everyone, every team member worked to further the project
+* Everyone contributed and participated 
 * Efficient planning and time management 
 
 **What can be improved?**
-* It would be ideal to get a more concrete idea of how the web app will be implemented.
+* More details on the actual web app implementation need to be discussed
 
 # TeamQ_Sprint2_Meeting2_MeetingDate_Feb06
 
@@ -99,7 +99,7 @@ Make sure to use the following template when adding new meeting minutes:
 ## Round Table
 * Decided to use Laravel as a framework
 * Set up the local development environment of each team member
-* Set up a database with random data for testing purposes 
+* Created a database with random data for testing purposes 
 * Went over the user stories that would be delivered for Sprint 2.
 
 ## Action Items
@@ -130,7 +130,7 @@ Make sure to use the following template when adding new meeting minutes:
 | Vraj Patel | Attendee | Present |  
 	
 ## Round Table
-* Refactored spme of our previous user stories 
+* Refactored some of our previous user stories in order to better organize upcoming work
 * Understood how to correctly assign story points
 
 ## Action Items
