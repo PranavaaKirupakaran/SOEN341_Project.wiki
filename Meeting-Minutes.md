@@ -11,11 +11,11 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 
 **Meeting Log**
 
-* [TeamQ_Sprint#1_Meeting#1_MeetingDate_Jan23](#teamq_sprint1_meeting1_meetingdate_jan23)
-* [TeamQ_Sprint#2_Meeting#2_MeetingDate_Feb06](#teamq_sprint2_meeting2_meetingdate_feb06)
-* [TeamQ_Sprint#2_Meeting#3_MeetingDate_Feb13](#teamq_sprint2_meeting3_meetingdate_feb13)
-* [TeamQ_Sprint#2_Meeting#4_MeetingDate_Feb18](#teamq_sprint2_meeting4_meetingdate_feb18)
-* [TeamQ_Sprint#2_Meeting#5_MeetingDate_Feb20](#teamq_sprint2_meeting5_meetingdate_feb20)
+* [TeamQ_Sprint1_Meeting1_MeetingDate_Jan23](#teamq_sprint1_meeting1_meetingdate_jan23)
+* [TeamQ_Sprint2_Meeting2_MeetingDate_Feb06](#teamq_sprint2_meeting2_meetingdate_feb06)
+* [TeamQ_Sprint2_Meeting3_MeetingDate_Feb13](#teamq_sprint2_meeting3_meetingdate_feb13)
+* [TeamQ_Sprint2_Meeting4_MeetingDate_Feb18](#teamq_sprint2_meeting4_meetingdate_feb18)
+* [TeamQ_Sprint2_Meeting5_MeetingDate_Feb20](#teamq_sprint2_meeting5_meetingdate_feb20)
 
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
