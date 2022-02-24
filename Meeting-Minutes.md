@@ -11,16 +11,16 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 
 **Meeting Log**
 
-* [Team Q - Sprint#1 - Meeting#1 - Meeting Date: Jan. 23](#team-q---sprint1---meeting1---meeting-datejan-23)
-* [Team Q - Sprint#2 - Meeting#1 - Meeting Date: Feb. 6](#team-q---sprint2---meeting1---meeting-datefeb-6)
-* [Team Q - Sprint#2 - Meeting#2 - Meeting Date: Feb. 13](#team-q---sprint2---meeting2---meeting-datefeb-13)
-* [Team Q - Sprint#2 - Meeting#3 - Meeting Date: Feb. 18](#team-q---sprint2---meeting3---meeting-datefeb-18)
-* [Team Q - Sprint#2 - Meeting#4 - Meeting Date: Feb. 20](#team-q---sprint2---meeting4---meeting-datefeb-20)
+* [TeamQ_Sprint#1_Meeting#1_MeetingDate_Jan23](#teamq_sprint1_meeting1_meeting_datejan23)
+* [TeamQ_Sprint#2_Meeting#2_MeetingDate_Feb06](#teamq_sprint2_meeting2_meeting_datefeb06)
+* [TeamQ_Sprint#2_Meeting#3_MeetingDate_Feb13](#teamq_sprint2_meeting3_meeting_datefeb13)
+* [TeamQ_Sprint#2_Meeting#4_MeetingDate_Feb18](#teamq_sprint2_meeting4_meeting_datefeb18)
+* [TeamQ_Sprint#2_Meeting#5_MeetingDate_Feb20](#teamq_sprint2_meeting5_meeting_datefeb20)
 
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
 
-# TeamQ_Sprint#1_Meeting#1_Meeting_Date:Jan. 23
+# TeamQ_Sprint#1_Meeting#1_MeetingDate_Jan23
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -56,7 +56,7 @@ Decisions (with rationale, if necessary):
 **What can be improved?**
 * It would be ideal to get a more concrete idea of how the web app will be implemented.
 
-# Team Q_Sprint#2_Meeting#1_MeetingDate:Feb. 6
+# Team Q_Sprint#2_Meeting#1_MeetingDate_Feb06
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -93,7 +93,7 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 **What can be improved?**
 * We have to breakdown the user stories into more specific tasks in order to stay organized.
 
-# Team Q_Sprint#2_Meeting#2_MeetingDate:Feb. 13
+# Team Q_Sprint#2_Meeting#2_MeetingDate_Feb13
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -197,15 +197,15 @@ Based on last week’s progress, identify the key topics to be discussed as a gr
 ## Actions Items
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
-| Keep working on the minute meeting and adjust them | Amine Bouras | Feb. 23 | 
-| Add more acceptance test | Everyone | Feb. 22 |  
+| Keep working on the meeting minutes and adjust them | Amine Bouras | Feb. 23 | 
+| Add more acceptance tests | Everyone | Feb. 22 |  
 | Review acceptance test and story points | Grecia | Feb. 23 |
-| Do the risk management | Grecia | Mira | Feb. 22 |
+| Do the risk management | Mira Grecia| Feb. 22 |
 		
 ## Teamwork Review
 **What was successful so far?**
-* Most of the required points for sprint two are properly completed.
+* Most requireents for Sprint 2 were properly completed.
 * The assigned tasks are advancing as planned.
 
 **What can be improved?**
-* Find better time where everyone is available at the same time so we don't have to wait for anyone.
+* Find a better time for everyone to meet. 
