@@ -110,7 +110,7 @@ An overview of the tech stack used for the project was added. For more details, 
 | Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#sprint-planning)  | Completed |
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Completed |
 
-## Feature Development
+## ContinueFeature Development
 For Sprint 2, we worked on various features: Log In and Registration (for all user categories), including the creation of individual dashboards, Browsing of products, and the Shopping Cart.
 
 ## Acceptance Tests
