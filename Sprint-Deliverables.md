@@ -105,20 +105,20 @@ An overview of the tech stack used for the project was added. For more details, 
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#continued-feature-development)  | Completed |
-| Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing) Link to: [Methodology](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#acceptance-tests) | Completed |
-| Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#sprint-planning)  | Completed |
+| Feature Development | Implement three out of the four proposed features | Link to: [Implemented Feature](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#continued-feature-development)  | Completed |
+| Acceptance Tests | Make acceptance test suites for each user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing) Link to: [Methodology](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#all-acceptance-tests) | Completed |
+| Sprint 4 Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#sprint-4-planning)  | Completed |
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Completed |
 
 ## Continued Feature Development
 For Sprint 2, we worked on various features: Log In and Registration (for all user categories), including the creation of individual dashboards, Browsing of products, and the Shopping Cart.
 
-## Acceptance Tests
+## All Acceptance Tests
 Acceptance tests were created considering both success and failure scenarios. 
 
 To view a list of acceptance tests, visit: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing).
 
-## Sprint Planning
+## Sprint 4 Planning
 To plan for the upcoming Sprints, milestones for Sprints 2, 3, and 4 were added to track progress on groups of issues or pull requests in the repository. Morever, an agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
 
 Please refer to the following example:
