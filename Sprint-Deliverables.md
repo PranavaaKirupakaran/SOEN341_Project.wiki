@@ -111,24 +111,18 @@ An overview of the tech stack used for the project was added. For more details, 
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Completed |
 
 ## Continued Feature Development
-For Sprint 2, we worked on various features: Log In and Registration (for all user categories), including the creation of individual dashboards, Browsing of products, and the Shopping Cart.
+The main focus for sprint 3 was too implement searching/sorting of the products, a functional cart and seller/admin account from which products can be added and removed. We have also fixed the previously implemented dashboard of the user, now a customer can go to his account and update information such as address, name etc.
 
 ## All Acceptance Tests
-Acceptance tests were created considering both success and failure scenarios. 
+Acceptance were made for all of the currently existing user stories. A total of 13 acceptance test suites were made, when possible both success and failure scenarios were kept in mind when designing these test suites.
 
 To view a list of acceptance tests, visit: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing).
 
 ## Sprint 4 Planning
-To plan for the upcoming Sprints, milestones for Sprints 2, 3, and 4 were added to track progress on groups of issues or pull requests in the repository. Morever, an agile project board on GitHub was implemented to organize and prioritize our work. Boards for the Sprint Backlogs were created as well.
-
-Please refer to the following example:
-![](https://github.com/PranavaaKirupakaran/SOEN341_Project/blob/main/wiki/planning.png)
+Just like the previous sprint, the progress of the team is being monitored with the agile project board. By looking at the project board, the completed user stories can be seen and the expected user stories that should be completed in sprint 4 can also be seen. In the case, where some user story were not complete during sprint 3 these uncompleted user stories will be added to the list of user stories that need to be completed for sprint 4.
 
 To view the sprint backlogs, visit: [Agile Project Board](https://github.com/PranavaaKirupakaran/SOEN341_Project/projects/1).
 
 ## Meeting Minutes
 
 To view all of our minutes, visit: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes).
-
-## Additional Contributions
-An overview of the tech stack used for the project was added. For more details, visit: [App Overview](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Ecommerce-App-Overview). 
