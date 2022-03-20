@@ -105,12 +105,12 @@ An overview of the tech stack used for the project was added. For more details, 
 
 | Activities | Sprint Details | Reference | Status | 
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
-| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#feature-development)  | Completed |
+| Feature Development | Develop at least one feature and implement it, share it and contribute all to the work | Link to: [Browse Feature](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#continued-feature-development)  | Completed |
 | Acceptance Tests | Identify at least 2 acceptance test suites for the user stories, make them clear to find and link on GitHub | Link to: [Acceptance Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/sprints/sprint%202/testing) Link to: [Methodology](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#acceptance-tests) | Completed |
 | Sprint Planning | Summarize your plan for next sprint | Link to: [Sprint Planning](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#sprint-planning)  | Completed |
 | Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Completed |
 
-## ContinueFeature Development
+## Continued Feature Development
 For Sprint 2, we worked on various features: Log In and Registration (for all user categories), including the creation of individual dashboards, Browsing of products, and the Shopping Cart.
 
 ## Acceptance Tests
