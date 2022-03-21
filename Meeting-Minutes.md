@@ -182,3 +182,73 @@ Make sure to use the following template when adding new meeting minutes:
 
 **What can be improved?**
 * Meeting frequency could be increased provided that we can find a time that works for everyone
+
+# TeamQ_Sprint3_Meeting1_MeetingDate_Feb27
+
+## Roll call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Amine Bouras | Minute Taker | Present | 
+| Pranavaa Kirupakaran | Attendee | Present |  
+| Charbel Elias | Attendee | Present |  
+| Sami Farhat | Attendee | Present |  
+| Mira Aji | Attendee | Present |  
+| Vraj Patel | Attendee | Present |  
+| Grecia O'Brien | Attendee | Present |  
+	
+## Round Table
+* Talked about different acceptance tests,
+* Ideas about different implementation possibilites
+* Review of the current functionanlities and look of the website
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Keep working on the meeting minutes and adjust them | Amine Bouras | Feb. 27 | 
+| Add more acceptance tests | Everyone | Mar. 3 |  
+| Review acceptance tests and story points | Everyone | Mar. 5 |
+| Carry out risk assessment | Mira Grecia| Mar. 7 |
+| Fixing managing profile | Vraj Pranavaa Sami| Mar. 7 |
+| Adding cart functionality | Vraj Pranavaa | Mar. 11 |
+
+		
+## Retrospective
+**What was successful so far?**
+* Sprint 2 was a success since we were able to fulfill the requirements we had set for ourselves.
+* The separation of work was done superbly to everybody' strength. 
+
+**What can be improved?**
+* A better organisation and communication betweem the teemates could be done in order to make sure everything stay on track for sprint 3 since it is a busy part of the semester. 
+
+# TeamQ_Sprint3_Meeting2_MeetingDate_12March
+
+## Roll call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Amine Bouras | Minute Taker | Present | 
+| Pranavaa Kirupakaran | Attendee | Present |  
+| Charbel Elias | Attendee | Present |  
+| Sami Farhat | Attendee | Present |  
+| Mira Aji | Attendee | Present |  
+| Vraj Patel | Attendee | Present |  
+| Grecia O'Brien | Attendee | Present |  
+	
+## Round Table
+* Updating teammates about improvements in the feature implementations
+* Finalising different acceptances tests
+* Reviewing the organisations and separation of task and scheduling next meetings
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Keep working on the meeting minutes and adjust them | Amine Bouras | M. 17 | 
+| Add more acceptance tests | Everyone | Mar.15 |  
+| Seleer add posting | Vraj | Mar.17 |  
+| Admin account  | Vraj Pranavaa | Mar.17 |  
+		
+## Retrospective
+**What was successful so far?**
+*The task separation was perfectly set up
+* The dates allocated for the task to be done were reasonable and allowed every one to have some breathing space.
+**What can be improved?**
+*Given the fact that a lot of people had midterms, we were not able to moove as fast as we would have liked to. We need to be better organised and to communcate often between each other and give everyone frequent updates in order to make sure we stay on the right track at the right pace 
