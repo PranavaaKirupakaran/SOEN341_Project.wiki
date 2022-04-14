@@ -323,7 +323,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 *We need to improve the communication with some team members.
 
-# TeamQ_Sprint4_Meeting3_MeetingDate_13Apr
+# TeamQ_Sprint4_Meeting3_MeetingDate_13April
 
 ## Roll call
 | Team Member | Role | Attendance | 
