@@ -19,7 +19,7 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 * [TeamQ_Sprint3_Meeting2_MeetingDate_Mar12](#teamq_sprint3_meeting2_meetingdate_mar12)
 * [TeamQ_Sprint4_Meeting1_MeetingDate_Mar26](#teamq_sprint4_meeting1_meetingdate_mar26)
 * [TeamQ_Sprint4_Meeting2_MeetingDate_Apr08](#teamq_sprint4_meeting2_meetingdate_apr08)
-* [TeamQ_Sprint4_Meeting2_MeetingDate_Apr13](#teamq_sprint4_meeting2_meetingdate_apr13)
+* [TeamQ_Sprint4_Meeting3_MeetingDate_Apr13](#teamq_sprint4_meeting3_meetingdate_apr13)
 
 
 Make sure to use the following template when adding new meeting minutes:
