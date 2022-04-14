@@ -291,7 +291,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 *Given the fact that a lot of people are still in their midterm season we could not finish up the automated testing part.
 
-# TeamQ_Sprint4_Meeting2_MeetingDate_08Apr
+# TeamQ_Sprint4_Meeting2_MeetingDate_Apr08
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -323,7 +323,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 *We need to improve the communication with some team members.
 
-# TeamQ_Sprint4_Meeting3_MeetingDate_13Apr
+# TeamQ_Sprint4_Meeting3_MeetingDate_Apr13
 
 ## Roll call
 | Team Member | Role | Attendance | 
