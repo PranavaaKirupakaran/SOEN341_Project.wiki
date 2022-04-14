@@ -226,7 +226,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 * A better organisation and communication betweem the teammates could be done in order to make sure everything stay on track for sprint 3 since it is a busy part of the semester. 
 
-# TeamQ_Sprint3_Meeting2_MeetingDate_12March
+# TeamQ_Sprint3_Meeting2_MeetingDate_Mar12
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -259,7 +259,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 *Given the fact that a lot of people had midterms, we were not able to moove as fast as we would have liked to. We need to be better organised and to communcate often between each other and give everyone frequent updates in order to make sure we stay on the right track at the right pace 
 
-# TeamQ_Sprint4_Meeting1_MeetingDate_26March
+# TeamQ_Sprint4_Meeting1_MeetingDate_Mar26
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -291,7 +291,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 *Given the fact that a lot of people are still in their midterm season we could not finish up the automated testing part.
 
-# TeamQ_Sprint4_Meeting2_MeetingDate_8Apr
+# TeamQ_Sprint4_Meeting2_MeetingDate_08Apr
 
 ## Roll call
 | Team Member | Role | Attendance | 
@@ -323,7 +323,7 @@ Make sure to use the following template when adding new meeting minutes:
 **What can be improved?**
 *We need to improve the communication with some team members.
 
-# TeamQ_Sprint4_Meeting3_MeetingDate_13April
+# TeamQ_Sprint4_Meeting3_MeetingDate_13Apr
 
 ## Roll call
 | Team Member | Role | Attendance | 
