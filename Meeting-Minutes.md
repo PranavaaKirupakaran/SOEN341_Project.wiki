@@ -15,6 +15,12 @@ The purpose of this page is to keep track of our team interactions. Each meeting
 * [TeamQ_Sprint2_Meeting3_MeetingDate_Feb13](#teamq_sprint2_meeting3_meetingdate_feb13)
 * [TeamQ_Sprint2_Meeting4_MeetingDate_Feb18](#teamq_sprint2_meeting4_meetingdate_feb18)
 * [TeamQ_Sprint2_Meeting5_MeetingDate_Feb20](#teamq_sprint2_meeting5_meetingdate_feb20)
+* [TeamQ_Sprint3_Meeting1_MeetingDate_Feb27](#teamq_sprint3_meeting1_meetingdate_feb27)
+* [TeamQ_Sprint3_Meeting2_MeetingDate_Mar12](#teamq_sprint3_meeting2_meetingdate_mar12)
+* [TeamQ_Sprint4_Meeting1_MeetingDate_Mar26](#teamq_sprint4_meeting1_meetingdate_mar26)
+* [TeamQ_Sprint4_Meeting2_MeetingDate_Apr08](#teamq_sprint4_meeting2_meetingdate_apr08)
+* [TeamQ_Sprint4_Meeting2_MeetingDate_Apr13](#teamq_sprint4_meeting2_meetingdate_apr13)
+
 
 Make sure to use the following template when adding new meeting minutes:
 [Meeting Template](#meeting-template), do not forget to add the notes at the bottom of page.
@@ -218,7 +224,7 @@ Make sure to use the following template when adding new meeting minutes:
 * The separation of work was done superbly to everybody' strength. 
 
 **What can be improved?**
-* A better organisation and communication betweem the teemates could be done in order to make sure everything stay on track for sprint 3 since it is a busy part of the semester. 
+* A better organisation and communication betweem the teammates could be done in order to make sure everything stay on track for sprint 3 since it is a busy part of the semester. 
 
 # TeamQ_Sprint3_Meeting2_MeetingDate_12March
 
@@ -252,3 +258,97 @@ Make sure to use the following template when adding new meeting minutes:
 * The dates allocated for the task to be done were reasonable and allowed every one to have some breathing space.
 **What can be improved?**
 *Given the fact that a lot of people had midterms, we were not able to moove as fast as we would have liked to. We need to be better organised and to communcate often between each other and give everyone frequent updates in order to make sure we stay on the right track at the right pace 
+
+# TeamQ_Sprint4_Meeting1_MeetingDate_26March
+
+## Roll call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Amine Bouras | Minute Taker | Present | 
+| Pranavaa Kirupakaran | Attendee | Present |  
+| Charbel Elias | Attendee | Present |  
+| Sami Farhat | Attendee | Present |  
+| Mira Aji | Attendee | Absent |  
+| Vraj Patel | Attendee | Present |  
+| Grecia O'Brien | Attendee | Present |  
+	
+## Round Table
+* Updating teammates about the review from the TA
+* Trying to start and work on automated testing
+* Work on the star feature and the comment feature
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Keep working on the meeting minutes and adjust them | Amine Bouras | Mar.31 | 
+| Work on automated testing | Mira Aji | Mar.31 |  
+| Seleer add posting | Vraj | Mar.31 |  
+| Admin account  | Vraj Pranavaa | Mar.31 |  
+		
+## Retrospective
+**What was successful so far?**
+*Even with all the different schedule we are still managing to meet with everyone.
+**What can be improved?**
+*Given the fact that a lot of people are still in their midterm season we could not finish up the automated testing part.
+
+# TeamQ_Sprint4_Meeting2_MeetingDate_8Apr
+
+## Roll call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Amine Bouras | Minute Taker | Present | 
+| Pranavaa Kirupakaran | Attendee | Present |  
+| Charbel Elias | Attendee | Present |  
+| Sami Farhat | Attendee | Present |  
+| Mira Aji | Attendee | Absent |  
+| Vraj Patel | Attendee | Present |  
+| Grecia O'Brien | Attendee | Present |  
+	
+## Round Table
+* Trying to figure out the automated testing
+* Start working on the presentation
+* Finalize the previous features
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Keep working on the meeting minutes and adjust them | Amine Bouras | Apr.13 | 
+| Work on automated testing | Mira Aji | Apr.13 |  
+| Finish the previous features | Vraj | Apr.13 |  
+| Work on the presentation  | Vraj Pranavaa | Apr.13 |  
+		
+## Retrospective
+**What was successful so far?**
+*The presentation is almost finished and we don't have much work left to do.
+**What can be improved?**
+*We need to improve the communication with some team members.
+
+# TeamQ_Sprint4_Meeting3_MeetingDate_13Apr
+
+## Roll call
+| Team Member | Role | Attendance | 
+| ------------------- | ------------------- |  ------------------- | 
+| Amine Bouras | Minute Taker | Present | 
+| Pranavaa Kirupakaran | Attendee | Present |  
+| Charbel Elias | Attendee | Present |  
+| Sami Farhat | Attendee | Present |  
+| Mira Aji | Attendee | Absent |  
+| Vraj Patel | Attendee | Present |  
+| Grecia O'Brien | Attendee | Present |  
+	
+## Round Table
+* Separating the work for the final report
+* Organize the future meetings for the final report.
+
+## Action Items
+| Items | Assignee | Due date | 
+| ------------------- | ------------------- |  ------------------- | 
+| Keep working on the meeting minutes and adjust them | Amine Bouras | Apr.17 | 
+| Work on automated testing | Mira Aji | Apr.17 |  
+| Work on the final report and separate the work  | Everyone | Apr.17 |  
+		
+## Retrospective
+**What was successful so far?**
+*The presentation went smoothly and we had good feedback from the teacher
+**What can be improved?**
+*Once again the communication with certain team member is a bit problematic
