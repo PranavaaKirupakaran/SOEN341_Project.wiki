@@ -281,7 +281,7 @@ Make sure to use the following template when adding new meeting minutes:
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the meeting minutes and adjust them | Amine Bouras | Mar.31 | 
-| Work on automated testing | Mira Aji | Mar.31 |  
+| Work on automated testing | Mira Aji, Grecia O'Brien | Mar.31 |  
 | Seleer add posting | Vraj | Mar.31 |  
 | Admin account  | Vraj Pranavaa | Mar.31 |  
 		
@@ -313,7 +313,7 @@ Make sure to use the following template when adding new meeting minutes:
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the meeting minutes and adjust them | Amine Bouras | Apr.13 | 
-| Work on automated testing | Mira Aji | Apr.13 |  
+| Work on automated testing | Mira Aji, Grecia O'Brien | Apr.13 |  
 | Finish the previous features | Vraj | Apr.13 |  
 | Work on the presentation  | Vraj Pranavaa | Apr.13 |  
 		
@@ -344,7 +344,7 @@ Make sure to use the following template when adding new meeting minutes:
 | Items | Assignee | Due date | 
 | ------------------- | ------------------- |  ------------------- | 
 | Keep working on the meeting minutes and adjust them | Amine Bouras | Apr.17 | 
-| Work on automated testing | Mira Aji | Apr.17 |  
+| Work on automated testing | Mira Aji, Grecia O'Brien | Apr.17 |  
 | Work on the final report and separate the work  | Everyone | Apr.17 |  
 		
 ## Retrospective
