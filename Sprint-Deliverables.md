@@ -135,8 +135,8 @@ To view all of our minutes, visit: [Meeting Minutes](https://github.com/Pranavaa
 | ------------------- | ------------------- |  ------------------- | ------------------- | 
 | Finish Feature Development | Finish implementing the features that are left | Link to: [Finishing Feature Development](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#finish-feature-development)  | Completed |
 | Architecture | Make the architecture of the ecommerce | Link to: [Architecture](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#architecture) | Completed |
-| Automated Testing| create automated test suite and test all the different portions of the website with a testing framework | Link to: [Automated Testing](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#automated-testing) | Uncomplete |
-| Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Uncomplete |
+| Automated Testing| create automated test suite and test all the different portions of the website with a testing framework | Link to: [Automated Testing](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Sprint-Deliverables#automated-testing) | Incomplete |
+| Meeting Minutes| Update the meetings minutes | Link to: [Meeting Minutes](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Meeting-Minutes) | Completed |
 
 ## Finish Feature Development
 The main focus for sprint 4 was to finish implementing the feature that are left. In other words, clearing out the list of user stories. Some of the implemented feature for sprint didn't work properly so those one should also be fixed.
