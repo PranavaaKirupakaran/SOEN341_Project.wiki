@@ -147,7 +147,7 @@ The architecture of the website should be made. The architecture pattern is that
 To view the architecture, visit: [Architecture](https://github.com/PranavaaKirupakaran/SOEN341_Project/wiki/Architecture).
 
 ## Automated Testing
-
+A few automated tests were implemented and can seen over here: [Automated Tests](https://github.com/PranavaaKirupakaran/SOEN341_Project/tree/main/ecommerce/tests)
 
 ## Meeting Minutes
 
